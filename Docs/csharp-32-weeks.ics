@@ -1,0 +1,2450 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Codex//CSharp 32 Week Roadmap RU//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:C# — 32 недели
+X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+X-LIC-LOCATION:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:20141026T020000
+TZOFFSETFROM:+0400
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dc6cc257-1b68-5a8a-bf86-dbfb5a017271@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261208T190000
+DTEND;TZID=Europe/Moscow:20261208T210000
+SUMMARY:C# Н01 · Теория: Среда и модель исполне
+ ния
+DESCRIPTION:Неделя 1/32. Среда и модель исполнен
+ ия\nКнига: главы 1–2: основное\; историчес
+ кий обзор кратко\nРазобрать SDK\, runtime\, ком
+ пилятор\, IL и CLR. Запустить консольный про
+ ект net10.0\; записать версии SDK и целевой пл
+ атформы.\nКритерий: Самостоятельно созда
+ ть и запустить проект\; объяснить путь от
+  исходника до выполнения.\nРитм: две пауз
+ ы по 5 минут внутри 2 часов. Время предпол
+ ожено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://lea
+ rn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/\nhttps://learn.micros
+ oft.com/en-us/dotnet/core/tools/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3424a5a7-b7cb-5ba7-b9b4-cc8328049630@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261210T190000
+DTEND;TZID=Europe/Moscow:20261210T210000
+SUMMARY:C# Н01 · Практика без ИИ: Среда и модель
+  исполнения
+DESCRIPTION:Неделя 1/32. Среда и модель исполнен
+ ия\nКнига: главы 1–2: основное\; историчес
+ кий обзор кратко\nСоздать HelloControl с явным 
+ Main\, вводом имени и выводом статуса. Внес
+ ти синтаксическую ошибку и прочитать ди
+ агностику.\nКритерий: Самостоятельно соз
+ дать и запустить проект\; объяснить путь 
+ от исходника до выполнения.\nРитм: две па
+ узы по 5 минут внутри 2 часов. Время предп
+ оложено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps:/
+ /learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/\nhttps://learn.mi
+ crosoft.com/en-us/dotnet/core/tools/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b0a01a-0ae9-58f5-88bf-c8e506dacba6@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261212T190000
+DTEND;TZID=Europe/Moscow:20261212T210000
+SUMMARY:C# Н01 · Актуализация и ControlSystem: Среда и
+  модель исполнения
+DESCRIPTION:Неделя 1/32. Среда и модель исполнен
+ ия\nКнига: главы 1–2: основное\; историчес
+ кий обзор кратко\nСопоставить Main с top-level s
+ tatements. Завести Git-репозиторий и журнал об
+ учения\; сохранить первый коммит. ControlSystem
+ : Найти solution\, проекты\, точки входа серве
+ ра и агента\; без исходников создать учеб
+ ный каталог с README предположений. Агент: П
+ опросить объяснить одну ошибку после со
+ бственной попытки\; проверить объяснени
+ е изменением программы.\nКритерий: Самос
+ тоятельно создать и запустить проект\; о
+ бъяснить путь от исходника до выполнени
+ я.\nРитм: две паузы по 5 минут внутри 2 часо
+ в. Время предположено: 19:00–21:00 Europe/Moscow.\nМ
+ атериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/tour-of
+ -csharp/\nhttps://learn.microsoft.com/en-us/dotnet/core/tools/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d2412455-6344-529e-a2ee-3fb82d1a5016@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261215T190000
+DTEND;TZID=Europe/Moscow:20261215T210000
+SUMMARY:C# Н02 · Теория: Типы\, значения и преоб
+ разования
+DESCRIPTION:Неделя 2/32. Типы\, значения и преобр
+ азования\nКнига: главы 3: основное\nСравни
+ ть int\, long\, double\, decimal\, bool и char\; область вид
+ имости\, var\, явное преобразование\, переп
+ олнение.\nКритерий: Предсказать результа
+ т пяти преобразований\; показать границу
+  диапазона и обработку неверного ввода.\n
+ Ритм: две паузы по 5 минут внутри 2 часов. 
+ Время предположено: 19:00–21:00 Europe/Moscow.\nМат
+ ериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamental
+ s/types/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-referen
+ ce/operators/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:37f0843a-1590-5e83-ad64-dbe6d6e51062@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261217T190000
+DTEND;TZID=Europe/Moscow:20261217T210000
+SUMMARY:C# Н02 · Практика без ИИ: Типы\, значени
+ я и преобразования
+DESCRIPTION:Неделя 2/32. Типы\, значения и преобр
+ азования\nКнига: главы 3: основное\nНаписа
+ ть калькулятор интервала опроса: ввод ми
+ ллисекунд\, перевод в секунды\; отвергать
+  некорректное значение через TryParse.\nКрит
+ ерий: Предсказать результат пяти преобр
+ азований\; показать границу диапазона и 
+ обработку неверного ввода.\nРитм: две пау
+ зы по 5 минут внутри 2 часов. Время предпо
+ ложено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://l
+ earn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/\nhttps://learn.
+ microsoft.com/en-us/dotnet/csharp/language-reference/operators/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5d7f182d-9514-58c0-8831-f9746e6a5c34@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261219T190000
+DTEND;TZID=Europe/Moscow:20261219T210000
+SUMMARY:C# Н02 · Актуализация и ControlSystem: Типы\, з
+ начения и преобразования
+DESCRIPTION:Неделя 2/32. Типы\, значения и преобр
+ азования\nКнига: главы 3: основное\nОтлича
+ ть тип переменной от значения\; на двух п
+ римерах показать потери точности. Nullable re
+ ference types включить\, подробности позже. Contro
+ lSystem: Выбрать типы для AgentId\, времени отве
+ та\, счётчика ошибок\; обосновать выбор в 
+ заметке. Агент: Попросить 5 задач на типы 
+ без решений\; сначала решить самостоятел
+ ьно.\nКритерий: Предсказать результат пя
+ ти преобразований\; показать границу диа
+ пазона и обработку неверного ввода.\nРит
+ м: две паузы по 5 минут внутри 2 часов. Вре
+ мя предположено: 19:00–21:00 Europe/Moscow.\nМатери
+ алы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/type
+ s/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-reference/ope
+ rators/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7d028538-4190-50ee-ae20-f6caeb40ef97@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261222T190000
+DTEND;TZID=Europe/Moscow:20261222T210000
+SUMMARY:C# Н03 · Теория: Выражения и принятие р
+ ешений
+DESCRIPTION:Неделя 3/32. Выражения и принятие ре
+ шений\nКнига: главы 4\; 5: if и switch\nПриоритет
+  операций\, короткое замыкание\, сравнени
+ я\, составное присваивание\; побитовые оп
+ ерации только на простом флаге.\nКритери
+ й: Объяснить && и &\; все граничные примеры 
+ дают заранее записанный результат.\nРитм
+ : две паузы по 5 минут внутри 2 часов. Врем
+ я предположено: 19:00–21:00 Europe/Moscow.\nМатериа
+ лы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-reference/
+ operators/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-refer
+ ence/statements/selection-statements\nhttps://learn.microsoft.com/en-us/do
+ tnet/csharp/fundamentals/patterns/pattern-matching
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cff41ac7-656d-5341-a140-359a130be025@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261224T190000
+DTEND;TZID=Europe/Moscow:20261224T210000
+SUMMARY:C# Н03 · Практика без ИИ: Выражения и пр
+ инятие решений
+DESCRIPTION:Неделя 3/32. Выражения и принятие ре
+ шений\nКнига: главы 4\; 5: if и switch\nКлассифиц
+ ировать состояние по задержке и числу ош
+ ибок. Проверить границы 0\, порог−1\, поро
+ г\, порог+1.\nКритерий: Объяснить && и &\; все 
+ граничные примеры дают заранее записанн
+ ый результат.\nРитм: две паузы по 5 минут в
+ нутри 2 часов. Время предположено: 19:00–21:0
+ 0 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/d
+ otnet/csharp/language-reference/operators/\nhttps://learn.microsoft.com/en
+ -us/dotnet/csharp/language-reference/statements/selection-statements\nhttp
+ s://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/pattern-
+ matching
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0ecf0ec6-8ae0-5757-8b2e-e1b840c3795c@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261226T190000
+DTEND;TZID=Europe/Moscow:20261226T210000
+SUMMARY:C# Н03 · Актуализация и ControlSystem: Выраже
+ ния и принятие решений
+DESCRIPTION:Неделя 3/32. Выражения и принятие ре
+ шений\nКнига: главы 4\; 5: if и switch\nСравнить s
+ witch statement и switch expression\; написать одинакову
+ ю логику двумя способами. ControlSystem: Состав
+ ить таблицу решений Online/Degraded/Offline для уче
+ бной модели. Агент: Попросить найти неод
+ нозначные условия в собственной таблице
+  решений\; проверить контрпример.\nКритер
+ ий: Объяснить && и &\; все граничные пример
+ ы дают заранее записанный результат.\nРи
+ тм: две паузы по 5 минут внутри 2 часов. Вр
+ емя предположено: 19:00–21:00 Europe/Moscow.\nМатер
+ иалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-refere
+ nce/operators/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-r
+ eference/statements/selection-statements\nhttps://learn.microsoft.com/en-u
+ s/dotnet/csharp/fundamentals/patterns/pattern-matching
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ffecf29a-a09d-5200-ba4f-ff94f9fd10a9@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261229T190000
+DTEND;TZID=Europe/Moscow:20261229T210000
+SUMMARY:C# Н04 · Теория: Циклы и контроль №1
+DESCRIPTION:Неделя 4/32. Циклы и контроль №1\nКни
+ га: главы 5: циклы\; повтор 1–4\nПовторить п
+ робелы: Разобрать for\, while\, do\, foreach\, break\, cont
+ inue\; выполнить ручную трассировку двух ц
+ иклов.\nКритерий: Контроль №1: корректный
+  цикл\, объяснение типов и условий\; прото
+ кол по общей шкале.\nКонтроль заменяет об
+ ычную практику. Рубрика: теория/код/.NET/ак
+ туализация по 0–2\; минимум 6/8 без нуля по 
+ теории/коду. Агент отдельно.\nРитм: две па
+ узы по 5 минут внутри 2 часов. Время предп
+ оложено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps:/
+ /learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/ite
+ ration-statements\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundame
+ ntals/types/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:abfb77d4-a895-5276-804a-dac66c91c1c1@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20261231T190000
+DTEND;TZID=Europe/Moscow:20261231T210000
+SUMMARY:C# Н04 · Контроль без ИИ: Циклы и контро
+ ль №1
+DESCRIPTION:Неделя 4/32. Циклы и контроль №1\nКни
+ га: главы 5: циклы\; повтор 1–4\nКонтроль бе
+ з ИИ: Без ИИ написать обработку 10 измерен
+ ий: минимум\, максимум\, среднее\, число ош
+ ибок\; пустой ввод обработать отдельно. З
+ адание: 10 измерений: типы\, условия\, цикл
+ ы и пустой ввод.\nКритерий: Контроль №1: к
+ орректный цикл\, объяснение типов и усло
+ вий\; протокол по общей шкале.\nКонтроль з
+ аменяет обычную практику. Рубрика: теори
+ я/код/.NET/актуализация по 0–2\; минимум 6/8 б
+ ез нуля по теории/коду. Агент отдельно.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-refe
+ rence/statements/iteration-statements\nhttps://learn.microsoft.com/en-us/d
+ otnet/csharp/fundamentals/types/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:59e04e76-9257-5301-99dd-9826e3e683eb@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270102T190000
+DTEND;TZID=Europe/Moscow:20270102T210000
+SUMMARY:C# Н04 · Контроль с агентом: Циклы и кон
+ троль №1
+DESCRIPTION:Неделя 4/32. Циклы и контроль №1\nКни
+ га: главы 5: циклы\; повтор 1–4\nУчиться пол
+ ьзоваться точкой останова и пошаговым в
+ ыполнением\; записать причину одной ошиб
+ ки границы. ControlSystem: Учебный цикл опроса 
+ с ограниченным числом повторов\, без реа
+ льных сетевых команд. Агент: Только посл
+ е самостоятельного контроля: сравнить р
+ ешение агента со своим и найти отличие н
+ а краевом случае.\nКритерий: Контроль №1: 
+ корректный цикл\, объяснение типов и усл
+ овий\; протокол по общей шкале.\nКонтроль 
+ заменяет обычную практику. Рубрика: теор
+ ия/код/.NET/актуализация по 0–2\; минимум 6/8 
+ без нуля по теории/коду. Агент отдельно.\n
+ Ритм: две паузы по 5 минут внутри 2 часов. 
+ Время предположено: 19:00–21:00 Europe/Moscow.\nМат
+ ериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-re
+ ference/statements/iteration-statements\nhttps://learn.microsoft.com/en-us
+ /dotnet/csharp/fundamentals/types/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:efc3ba93-ebe6-59f0-8fe1-1e0858cf8ed5@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270105T190000
+DTEND;TZID=Europe/Moscow:20270105T210000
+SUMMARY:C# Н05 · Теория: Классы\, объекты и ссыл
+ ки
+DESCRIPTION:Неделя 5/32. Классы\, объекты и ссылк
+ и\nКнига: главы 6: классы\, конструкторы\, th
+ is\; финализаторы обзорно\nСостояние и пов
+ едение\, конструктор\, ссылка и объект\, п
+ рисваивание ссылок. Не смешивать время ж
+ изни объекта и область видимости.\nКрите
+ рий: Нарисовать две ссылки на один объек
+ т\; объяснить new и отличие экземпляров.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/
+ object-oriented/\nhttps://learn.microsoft.com/en-us/dotnet/standard/garbag
+ e-collection/fundamentals
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:74549adf-d2e0-59a3-8aa4-219b2356490f@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270107T190000
+DTEND;TZID=Europe/Moscow:20270107T210000
+SUMMARY:C# Н05 · Практика без ИИ: Классы\, объек
+ ты и ссылки
+DESCRIPTION:Неделя 5/32. Классы\, объекты и ссылк
+ и\nКнига: главы 6: классы\, конструкторы\, th
+ is\; финализаторы обзорно\nСделать Agent с ид
+ ентификатором и состоянием\; присвоить о
+ дну ссылку двум переменным и объяснить н
+ аблюдаемое изменение.\nКритерий: Нарисов
+ ать две ссылки на один объект\; объяснить
+  new и отличие экземпляров.\nРитм: две пауз
+ ы по 5 минут внутри 2 часов. Время предпол
+ ожено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://lea
+ rn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/\nhttps:
+ //learn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamental
+ s
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:910c2e54-4dc6-5a39-ae45-96f82a749a8e@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270109T190000
+DTEND;TZID=Europe/Moscow:20270109T210000
+SUMMARY:C# Н05 · Актуализация и ControlSystem: Классы\
+ , объекты и ссылки
+DESCRIPTION:Неделя 5/32. Классы\, объекты и ссылк
+ и\nКнига: главы 6: классы\, конструкторы\, th
+ is\; финализаторы обзорно\nРазобрать GC на 
+ уровне достижимости. Не добавлять финал
+ изатор в обычный учебный класс. ControlSystem: 
+ Найти один доменный класс\; выписать его 
+ обязанности и кто меняет состояние. Аген
+ т: Попросить вопрос на модель памяти\; от
+ ветить с рисунком до запуска кода.\nКрите
+ рий: Нарисовать две ссылки на один объек
+ т\; объяснить new и отличие экземпляров.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/
+ object-oriented/\nhttps://learn.microsoft.com/en-us/dotnet/standard/garbag
+ e-collection/fundamentals
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:70778569-8149-5a01-9572-bde2b3be05ca@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270112T190000
+DTEND;TZID=Europe/Moscow:20270112T210000
+SUMMARY:C# Н06 · Теория: Массивы\, строки и разб
+ ор ввода
+DESCRIPTION:Неделя 6/32. Массивы\, строки и разбо
+ р ввода\nКнига: главы 7: основное\nИндекса
+ ция\, Length\, foreach\, копирование ссылки на ма
+ ссив\, неизменяемость строки\; многомерн
+ ые массивы на одном примере.\nКритерий: П
+ оказать пустую строку\, неверное число\, 
+ выход индекса\; объяснить\, что меняется 
+ при присваивании массива.\nРитм: две пауз
+ ы по 5 минут внутри 2 часов. Время предпол
+ ожено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://lea
+ rn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arra
+ ys\nhttps://learn.microsoft.com/en-us/dotnet/standard/base-types/formattin
+ g-types
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1fc92fd4-a407-54b6-97f7-433a7cd5acd5@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270114T190000
+DTEND;TZID=Europe/Moscow:20270114T210000
+SUMMARY:C# Н06 · Практика без ИИ: Массивы\, стро
+ ки и разбор ввода
+DESCRIPTION:Неделя 6/32. Массивы\, строки и разбо
+ р ввода\nКнига: главы 7: основное\nРазобра
+ ть строки AgentId\;Status\;Latency в массивы\; посчи
+ тать валидные записи и причины отбраков
+ ки.\nКритерий: Показать пустую строку\, не
+ верное число\, выход индекса\; объяснить\,
+  что меняется при присваивании массива.\n
+ Ритм: две паузы по 5 минут внутри 2 часов. 
+ Время предположено: 19:00–21:00 Europe/Moscow.\nМат
+ ериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-re
+ ference/builtin-types/arrays\nhttps://learn.microsoft.com/en-us/dotnet/sta
+ ndard/base-types/formatting-types
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d2f592-e267-583a-832e-fd0673681275@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270116T190000
+DTEND;TZID=Europe/Moscow:20270116T210000
+SUMMARY:C# Н06 · Актуализация и ControlSystem: Массив
+ ы\, строки и разбор ввода
+DESCRIPTION:Неделя 6/32. Массивы\, строки и разбо
+ р ввода\nКнига: главы 7: основное\nИнтерпо
+ ляция строк\, диапазоны на ознакомительн
+ ом примере\; помнить\, что границы требую
+ т проверки. ControlSystem: Сделать набор из 8 вы
+ мышленных записей телеметрии и ожидаемы
+ й итог обработки. Агент: Попросить добав
+ ить испорченные входные строки\; объясни
+ ть ожидаемое поведение до проверки.\nКри
+ терий: Показать пустую строку\, неверное 
+ число\, выход индекса\; объяснить\, что ме
+ няется при присваивании массива.\nРитм: д
+ ве паузы по 5 минут внутри 2 часов. Время п
+ редположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\
+ nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builti
+ n-types/arrays\nhttps://learn.microsoft.com/en-us/dotnet/standard/base-typ
+ es/formatting-types
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:967e22c0-37e4-5695-b325-945bf097e668@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270119T190000
+DTEND;TZID=Europe/Moscow:20270119T210000
+SUMMARY:C# Н07 · Теория: Методы и передача пара
+ метров
+DESCRIPTION:Неделя 7/32. Методы и передача парам
+ етров\nКнига: главы 8: доступ\, параметры\, 
+ перегрузки\nprivate/public\, возврат значений\, 
+ перегрузка\; отличие передачи ссылки по 
+ значению от ref и out\; params и необязательные 
+ аргументы.\nКритерий: Без подсказки объя
+ снить три варианта параметров и исправи
+ ть метод с лишней мутацией.\nРитм: две пау
+ зы по 5 минут внутри 2 часов. Время предпо
+ ложено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://l
+ earn.microsoft.com/en-us/dotnet/csharp/methods\nhttps://learn.microsoft.co
+ m/en-us/dotnet/csharp/fundamentals/object-oriented/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e1579296-b9ed-5266-839a-849787226e23@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270121T190000
+DTEND;TZID=Europe/Moscow:20270121T210000
+SUMMARY:C# Н07 · Практика без ИИ: Методы и перед
+ ача параметров
+DESCRIPTION:Неделя 7/32. Методы и передача парам
+ етров\nКнига: главы 8: доступ\, параметры\, 
+ перегрузки\nВынести TryParseTelemetry и расчёт с
+ татистики в методы. Обычный код предпоче
+ сть без ref\, где он не нужен.\nКритерий: Без
+  подсказки объяснить три варианта парам
+ етров и исправить метод с лишней мутацие
+ й.\nРитм: две паузы по 5 минут внутри 2 часо
+ в. Время предположено: 19:00–21:00 Europe/Moscow.\nМ
+ атериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/methods
+ \nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-orie
+ nted/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ed7d96f3-fa64-54fe-9650-26709d14adf5@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270123T190000
+DTEND;TZID=Europe/Moscow:20270123T210000
+SUMMARY:C# Н07 · Актуализация и ControlSystem: Методы 
+ и передача параметров
+DESCRIPTION:Неделя 7/32. Методы и передача парам
+ етров\nКнига: главы 8: доступ\, параметры\, 
+ перегрузки\nДобавить простые проверки в
+ ходов\; обсудить небольшой метод с одной 
+ ответственностью и именованные аргумен
+ ты. ControlSystem: Проследить один вызов на 2–3 
+ уровня\; выписать вход\, выход и побочный 
+ эффект каждого метода. Агент: Попросить 
+ провести ревью сигнатур без переписыван
+ ия тела методов.\nКритерий: Без подсказки
+  объяснить три варианта параметров и исп
+ равить метод с лишней мутацией.\nРитм: дв
+ е паузы по 5 минут внутри 2 часов. Время пр
+ едположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nh
+ ttps://learn.microsoft.com/en-us/dotnet/csharp/methods\nhttps://learn.micr
+ osoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:04d7e461-2aa4-524d-92cd-cc3fc6833a4a@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270126T190000
+DTEND;TZID=Europe/Moscow:20270126T210000
+SUMMARY:C# Н08 · Теория: Свойства и контроль №2
+DESCRIPTION:Неделя 8/32. Свойства и контроль №2\n
+ Книга: главы 10: свойства\; 8: закрепление\n
+ Повторить пробелы: Инвариант объекта\, п
+ оле и свойство\; get/set\, ограничение доступ
+ а\; индексаторы перенести на неделю 18.\nКр
+ итерий: Контроль №2: класс с инвариантом\
+ , корректные методы и объяснение ссылок.\
+ nКонтроль заменяет обычную практику. Руб
+ рика: теория/код/.NET/актуализация по 0–2\; 
+ минимум 6/8 без нуля по теории/коду. Агент 
+ отдельно.\nРитм: две паузы по 5 минут внут
+ ри 2 часов. Время предположено: 19:00–21:00 Euro
+ pe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/
+ csharp/programming-guide/classes-and-structs/properties\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:782879e4-7585-53d6-918c-e08426cdc2e9@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270128T190000
+DTEND;TZID=Europe/Moscow:20270128T210000
+SUMMARY:C# Н08 · Контроль без ИИ: Свойства и кон
+ троль №2
+DESCRIPTION:Неделя 8/32. Свойства и контроль №2\n
+ Книга: главы 10: свойства\; 8: закрепление\n
+ Контроль без ИИ: Защитить интервал опрос
+ а от значений вне 100–60000 мс\; проверить ко
+ нструктор и изменение свойства. Задание:
+  AgentConfig: ссылки\, параметры и сохранение и
+ нварианта.\nКритерий: Контроль №2: класс 
+ с инвариантом\, корректные методы и объя
+ снение ссылок.\nКонтроль заменяет обычну
+ ю практику. Рубрика: теория/код/.NET/актуал
+ изация по 0–2\; минимум 6/8 без нуля по теор
+ ии/коду. Агент отдельно.\nРитм: две паузы 
+ по 5 минут внутри 2 часов. Время предполож
+ ено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.m
+ icrosoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/pro
+ perties\nhttps://learn.microsoft.com/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:376d8ba5-0fae-581f-8370-6ee72e58fb5a@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270130T190000
+DTEND;TZID=Europe/Moscow:20270130T210000
+SUMMARY:C# Н08 · Контроль с агентом: Свойства и 
+ контроль №2
+DESCRIPTION:Неделя 8/32. Свойства и контроль №2\n
+ Книга: главы 10: свойства\; 8: закрепление\n
+ Сравнить auto-property\, init и readonly\; выбрать сам
+ ый простой подход\, который сохраняет ин
+ вариант. ControlSystem: Учебный AgentConfig с валидн
+ ыми настройками. В реальном проекте найт
+ и путь изменения конфигурации. Агент: По
+ сле контроля попросить агента обойти ин
+ вариант\; исправить только подтверждённ
+ ую проблему.\nКритерий: Контроль №2: клас
+ с с инвариантом\, корректные методы и объ
+ яснение ссылок.\nКонтроль заменяет обычн
+ ую практику. Рубрика: теория/код/.NET/актуа
+ лизация по 0–2\; минимум 6/8 без нуля по тео
+ рии/коду. Агент отдельно.\nРитм: две паузы
+  по 5 минут внутри 2 часов. Время предполо
+ жено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn
+ .microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/p
+ roperties\nhttps://learn.microsoft.com/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:90c28ebd-e4fd-53c8-801a-576c1d64ac28@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270202T190000
+DTEND;TZID=Europe/Moscow:20270202T210000
+SUMMARY:C# Н09 · Теория: Наследование и компози
+ ция
+DESCRIPTION:Неделя 9/32. Наследование и композиц
+ ия\nКнига: главы 11: основное\nvirtual/override\, abst
+ ract\, base\, sealed\; различие переопределения и 
+ скрытия\; полиморфный вызов.\nКритерий: П
+ редсказать вызов через базовую ссылку\; 
+ обосновать выбранный вариант взаимодей
+ ствия.\nРитм: две паузы по 5 минут внутри 2 
+ часов. Время предположено: 19:00–21:00 Europe/Mosc
+ ow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/
+ fundamentals/object-oriented/inheritance\nhttps://learn.microsoft.com/en-u
+ s/dotnet/csharp/fundamentals/object-oriented/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e84d978b-68b9-5f02-b08f-61cae48e3d2f@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270204T190000
+DTEND;TZID=Europe/Moscow:20270204T210000
+SUMMARY:C# Н09 · Практика без ИИ: Наследование 
+ и композиция
+DESCRIPTION:Неделя 9/32. Наследование и композиц
+ ия\nКнига: главы 11: основное\nРеализовать 
+ учебный источник измерений двумя способ
+ ами: базовый класс и объект\, переданный 
+ в конструктор.\nКритерий: Предсказать вы
+ зов через базовую ссылку\; обосновать вы
+ бранный вариант взаимодействия.\nРитм: д
+ ве паузы по 5 минут внутри 2 часов. Время п
+ редположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\
+ nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-orien
+ ted/inheritance\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundament
+ als/object-oriented/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:62ad62bd-af8b-5e07-8156-fa1492f97c6b@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270206T190000
+DTEND;TZID=Europe/Moscow:20270206T210000
+SUMMARY:C# Н09 · Актуализация и ControlSystem: Наслед
+ ование и композиция
+DESCRIPTION:Неделя 9/32. Наследование и композиц
+ ия\nКнига: главы 11: основное\nСравнить ком
+ позицию с наследованием\; не строить мно
+ гоуровневую иерархию ради упражнения. Con
+ trolSystem: Найти зависимость\, которую можно 
+ заменить учебной реализацией\; описать ц
+ ену двух вариантов. Агент: Попросить пре
+ дложить альтернативу архитектуры\, пере
+ числить её недостатки своими словами.\nК
+ ритерий: Предсказать вызов через базову
+ ю ссылку\; обосновать выбранный вариант 
+ взаимодействия.\nРитм: две паузы по 5 мину
+ т внутри 2 часов. Время предположено: 19:00
+ –21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/
+ en-us/dotnet/csharp/fundamentals/object-oriented/inheritance\nhttps://lear
+ n.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:60509efe-9a6b-552d-8b23-91fde5ee3ef7@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270209T190000
+DTEND;TZID=Europe/Moscow:20270209T210000
+SUMMARY:C# Н10 · Теория: Интерфейсы\, структуры\
+ , перечисления
+DESCRIPTION:Неделя 10/32. Интерфейсы\, структуры\,
+  перечисления\nКнига: главы 12: основное\nК
+ онтракт интерфейса\, value/reference semantics\, копи
+ рование struct\; enum как набор именованных со
+ стояний.\nКритерий: Заменить источник бе
+ з изменения обработчика\; объяснить копи
+ рование и boxing на маленьком примере.\nРитм
+ : две паузы по 5 минут внутри 2 часов. Врем
+ я предположено: 19:00–21:00 Europe/Moscow.\nМатериа
+ лы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object
+ -oriented/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/t
+ ypes/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object
+ -oriented/inheritance
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b79f3077-8726-5396-9a6b-cd45fff8e6fe@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270211T190000
+DTEND;TZID=Europe/Moscow:20270211T210000
+SUMMARY:C# Н10 · Практика без ИИ: Интерфейсы\, с
+ труктуры\, перечисления
+DESCRIPTION:Неделя 10/32. Интерфейсы\, структуры\,
+  перечисления\nКнига: главы 12: основное\nВ
+ вести ITelemetrySource\, FakeTelemetrySource и AgentState\; срав
+ нить копирование структуры и класса на о
+ пыте.\nКритерий: Заменить источник без из
+ менения обработчика\; объяснить копиров
+ ание и boxing на маленьком примере.\nРитм: дв
+ е паузы по 5 минут внутри 2 часов. Время пр
+ едположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nh
+ ttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriente
+ d/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/\nh
+ ttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriente
+ d/inheritance
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8e910801-fc24-55d4-943e-7b88b85b9ce2@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270213T190000
+DTEND;TZID=Europe/Moscow:20270213T210000
+SUMMARY:C# Н10 · Актуализация и ControlSystem: Интерф
+ ейсы\, структуры\, перечисления
+DESCRIPTION:Неделя 10/32. Интерфейсы\, структуры\,
+  перечисления\nКнига: главы 12: основное\nИ
+ спользовать внедрение зависимости чере
+ з конструктор вручную\; контейнер зависи
+ мостей пока не нужен. ControlSystem: Нарисовать
+  направление зависимости от обработчика
+  к контракту\, а не к конкретному сетевом
+ у клиенту. Агент: Дать агенту контракт и 
+ попросить вторую fake-реализацию\; провери
+ ть соблюдение контракта.\nКритерий: Заме
+ нить источник без изменения обработчика
+ \; объяснить копирование и boxing на маленьк
+ ом примере.\nРитм: две паузы по 5 минут вну
+ три 2 часов. Время предположено: 19:00–21:00 Eu
+ rope/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotne
+ t/csharp/fundamentals/object-oriented/\nhttps://learn.microsoft.com/en-us/
+ dotnet/csharp/fundamentals/types/\nhttps://learn.microsoft.com/en-us/dotne
+ t/csharp/fundamentals/object-oriented/inheritance
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3f33ea0a-9b11-51b1-842b-68dd15e06104@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270216T190000
+DTEND;TZID=Europe/Moscow:20270216T210000
+SUMMARY:C# Н11 · Теория: Контракты ошибок
+DESCRIPTION:Неделя 11/32. Контракты ошибок\nКнига
+ : главы 13: основное\ntry/catch/finally\, throw\, стек в
+ ызовов\; отделить ожидаемую ошибку ввода
+  от исключения инфраструктуры.\nКритерий
+ : Для четырёх сбоев выбрать обоснованную
+  обработку\; прочитать stack trace.\nРитм: две п
+ аузы по 5 минут внутри 2 часов. Время пред
+ положено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps
+ ://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/\nhttps
+ ://learn.microsoft.com/en-us/dotnet/standard/io/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bcbd7e11-057b-5f00-82aa-597b828b326c@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270218T190000
+DTEND;TZID=Europe/Moscow:20270218T210000
+SUMMARY:C# Н11 · Практика без ИИ: Контракты оши
+ бок
+DESCRIPTION:Неделя 11/32. Контракты ошибок\nКнига
+ : главы 13: основное\nДобавить разбор конф
+ игурации: результат для неверного ввода 
+ и исключение при недоступном файле\; не г
+ лотать ошибки.\nКритерий: Для четырёх сбо
+ ев выбрать обоснованную обработку\; проч
+ итать stack trace.\nРитм: две паузы по 5 минут в
+ нутри 2 часов. Время предположено: 19:00–21:0
+ 0 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/d
+ otnet/csharp/fundamentals/exceptions/\nhttps://learn.microsoft.com/en-us/d
+ otnet/standard/io/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e28fac1b-bc21-5aff-be8c-3e6aa898eeb5@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270220T190000
+DTEND;TZID=Europe/Moscow:20270220T210000
+SUMMARY:C# Н11 · Актуализация и ControlSystem: Контра
+ кты ошибок
+DESCRIPTION:Неделя 11/32. Контракты ошибок\nКнига
+ : главы 13: основное\nСохранить стек через 
+ throw\; изучить using/IDisposable как подготовку к ф
+ айлам. ControlSystem: Составить таблицу: ошибка
+  → где обнаружить → кто решает → что соо
+ бщить пользователю. Агент: Попросить рев
+ ью обработчиков на потерю информации и с
+ лишком широкий catch.\nКритерий: Для четырё
+ х сбоев выбрать обоснованную обработку\;
+  прочитать stack trace.\nРитм: две паузы по 5 ми
+ нут внутри 2 часов. Время предположено: 19:
+ 00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.co
+ m/en-us/dotnet/csharp/fundamentals/exceptions/\nhttps://learn.microsoft.co
+ m/en-us/dotnet/standard/io/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c38f6a86-0562-546b-8e5a-a91ce638c45c@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270223T190000
+DTEND;TZID=Europe/Moscow:20270223T210000
+SUMMARY:C# Н12 · Теория: Небольшое ООП-приложен
+ ие и контроль №3
+DESCRIPTION:Неделя 12/32. Небольшое ООП-приложен
+ ие и контроль №3\nКнига: главы 6–13: повтор
+ \; 9 пока не обязателен\nПовторить пробелы
+ : Повторить границы объекта\, интерфейс\, 
+ исключение и жизненный цикл данных. Нову
+ ю большую тему не добавлять.\nКритерий: К
+ онтроль №3: работающий небольшой продук
+ т с классами — первая веха примерно трёх
+  месяцев.\nКонтроль заменяет обычную пра
+ ктику. Рубрика: теория/код/.NET/актуализац
+ ия по 0–2\; минимум 6/8 без нуля по теории/к
+ оду. Агент отдельно.\nРитм: две паузы по 5 
+ минут внутри 2 часов. Время предположено:
+  19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsof
+ t.com/en-us/dotnet/csharp/fundamentals/object-oriented/\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/csharp/fundamentals/exceptions/\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2db94955-feb2-5581-8b2d-2239693933ed@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270225T190000
+DTEND;TZID=Europe/Moscow:20270225T210000
+SUMMARY:C# Н12 · Контроль без ИИ: Небольшое ООП-
+ приложение и контроль №3
+DESCRIPTION:Неделя 12/32. Небольшое ООП-приложен
+ ие и контроль №3\nКнига: главы 6–13: повтор
+ \; 9 пока не обязателен\nКонтроль без ИИ: Б
+ ез ИИ собрать консольный реестр агентов 
+ в памяти: добавить\, найти\, изменить стат
+ ус\, вывести отчёт\; массив допустим. Зада
+ ние: Реестр агентов: классы\, интерфейс и 
+ ошибки.\nКритерий: Контроль №3: работающи
+ й небольшой продукт с классами — первая 
+ веха примерно трёх месяцев.\nКонтроль за
+ меняет обычную практику. Рубрика: теория
+ /код/.NET/актуализация по 0–2\; минимум 6/8 бе
+ з нуля по теории/коду. Агент отдельно.\nРи
+ тм: две паузы по 5 минут внутри 2 часов. Вр
+ емя предположено: 19:00–21:00 Europe/Moscow.\nМатер
+ иалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/ob
+ ject-oriented/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamenta
+ ls/exceptions/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:74b30b9f-b7c8-55df-b911-43a6f967a786@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270227T190000
+DTEND;TZID=Europe/Moscow:20270227T210000
+SUMMARY:C# Н12 · Контроль с агентом: Небольшое 
+ ООП-приложение и контроль №3
+DESCRIPTION:Неделя 12/32. Небольшое ООП-приложен
+ ие и контроль №3\nКнига: главы 6–13: повтор
+ \; 9 пока не обязателен\nРазделить ввод/вы
+ вод и предметную логику\; сохранить сцен
+ арий ручной проверки в README. ControlSystem: Пока
+ зать путь команды от консольного меню к 
+ изменению AgentState\; отметить одну лишнюю с
+ вязь. Агент: После самостоятельного зада
+ ния агент проверяет только один выбранн
+ ый модуль\; принять или отклонить замеча
+ ние с объяснением.\nКритерий: Контроль №3
+ : работающий небольшой продукт с классам
+ и — первая веха примерно трёх месяцев.\nК
+ онтроль заменяет обычную практику. Рубр
+ ика: теория/код/.NET/актуализация по 0–2\; м
+ инимум 6/8 без нуля по теории/коду. Агент о
+ тдельно.\nРитм: две паузы по 5 минут внутр
+ и 2 часов. Время предположено: 19:00–21:00 Europe
+ /Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/cs
+ harp/fundamentals/object-oriented/\nhttps://learn.microsoft.com/en-us/dotn
+ et/csharp/fundamentals/exceptions/\nhttps://learn.microsoft.com/en-us/dotn
+ et/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7eac4fea-898c-562c-af10-33ff3b372c15@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270302T190000
+DTEND;TZID=Europe/Moscow:20270302T210000
+SUMMARY:C# Н13 · Теория: Файлы и освобождение р
+ есурсов
+DESCRIPTION:Неделя 13/32. Файлы и освобождение ре
+ сурсов\nКнига: главы 14: основной файловый
+  ввод/вывод\nStream\, Reader/Writer\, кодировка\, пут
+ ь\, using и Dispose\; различать текст и байты.\nКр
+ итерий: Файл закрывается и при ошибке\; д
+ анные проходят round-trip без потери кирилли
+ цы.\nРитм: две паузы по 5 минут внутри 2 час
+ ов. Время предположено: 19:00–21:00 Europe/Moscow.\n
+ Материалы:\nhttps://learn.microsoft.com/en-us/dotnet/standard/io/
+ \nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:69550673-70fe-5063-9b64-1b2b4eeb5f72@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270304T190000
+DTEND;TZID=Europe/Moscow:20270304T210000
+SUMMARY:C# Н13 · Практика без ИИ: Файлы и освобо
+ ждение ресурсов
+DESCRIPTION:Неделя 13/32. Файлы и освобождение ре
+ сурсов\nКнига: главы 14: основной файловый
+  ввод/вывод\nСохранить реестр в текстовы
+ й файл и загрузить его обратно. Проверит
+ ь отсутствующий и пустой файл\, неверный 
+ путь.\nКритерий: Файл закрывается и при о
+ шибке\; данные проходят round-trip без потери 
+ кириллицы.\nРитм: две паузы по 5 минут вну
+ три 2 часов. Время предположено: 19:00–21:00 Eu
+ rope/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotne
+ t/standard/io/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamenta
+ ls/exceptions/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f305f39d-7bb0-532b-a384-11bebeebea9b@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270306T190000
+DTEND;TZID=Europe/Moscow:20270306T210000
+SUMMARY:C# Н13 · Актуализация и ControlSystem: Файлы и
+  освобождение ресурсов
+DESCRIPTION:Неделя 13/32. Файлы и освобождение ре
+ сурсов\nКнига: главы 14: основной файловый
+  ввод/вывод\nПользоваться Path и UTF-8\; JSON отл
+ ожить до недели 26\; не применять бинарную
+  сериализацию объектов. ControlSystem: Добавит
+ ь учебный файловый источник телеметрии\;
+  определить владельца открытого потока. 
+ Агент: Попросить сценарии файловых сбое
+ в и проверить два из них вручную.\nКритер
+ ий: Файл закрывается и при ошибке\; данны
+ е проходят round-trip без потери кириллицы.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/standard/io/\nhttps:
+ //learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:50985115-55f5-54bd-be17-35ba57bad573@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270309T190000
+DTEND;TZID=Europe/Moscow:20270309T210000
+SUMMARY:C# Н14 · Теория: Делегаты и лямбда-выра
+ жения
+DESCRIPTION:Неделя 14/32. Делегаты и лямбда-выраж
+ ения\nКнига: главы 15: делегаты и анонимны
+ е функции\nСигнатура делегата\, вызов\, Func
+ /Action/Predicate\; захват внешней переменной и в
+ ремя её жизни.\nКритерий: Написать подход
+ ящую сигнатуру и объяснить захват\; пока
+ зать ошибку с изменяемой внешней переме
+ нной.\nРитм: две паузы по 5 минут внутри 2 ч
+ асов. Время предположено: 19:00–21:00 Europe/Moscow
+ .\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/de
+ legates-overview\nhttps://learn.microsoft.com/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6bf001c4-1729-52de-9a4c-053e0ca70f2e@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270311T190000
+DTEND;TZID=Europe/Moscow:20270311T210000
+SUMMARY:C# Н14 · Практика без ИИ: Делегаты и лям
+ бда-выражения
+DESCRIPTION:Неделя 14/32. Делегаты и лямбда-выраж
+ ения\nКнига: главы 15: делегаты и анонимны
+ е функции\nСделать фильтр измерений\, при
+ нимающий условие\; заменить три повторяю
+ щихся метода одним алгоритмом.\nКритерий
+ : Написать подходящую сигнатуру и объясн
+ ить захват\; показать ошибку с изменяемо
+ й внешней переменной.\nРитм: две паузы по 
+ 5 минут внутри 2 часов. Время предположен
+ о: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.micro
+ soft.com/en-us/dotnet/csharp/delegates-overview\nhttps://learn.microsoft.c
+ om/en-us/dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3f48cefd-8c61-58be-b7ee-dcb5dac9cfb5@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270313T190000
+DTEND;TZID=Europe/Moscow:20270313T210000
+SUMMARY:C# Н14 · Актуализация и ControlSystem: Делега
+ ты и лямбда-выражения
+DESCRIPTION:Неделя 14/32. Делегаты и лямбда-выраж
+ ения\nКнига: главы 15: делегаты и анонимны
+ е функции\nСравнить именованный метод\, la
+ mbda и local function на маленьком примере\; не пр
+ ятать всю логику в лямбду. ControlSystem: Перед
+ ать стратегию проверки статуса в обрабо
+ тчик\; описать\, кто и когда её вызывает. А
+ гент: Попросить объяснение замыкания и п
+ одтвердить его выводом значений до и пос
+ ле изменения переменной.\nКритерий: Напи
+ сать подходящую сигнатуру и объяснить з
+ ахват\; показать ошибку с изменяемой вне
+ шней переменной.\nРитм: две паузы по 5 мин
+ ут внутри 2 часов. Время предположено: 19:00
+ –21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/
+ en-us/dotnet/csharp/delegates-overview\nhttps://learn.microsoft.com/en-us/
+ dotnet/csharp/methods
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:99e13f09-d019-57cf-9aa7-86bef5c17446@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270316T190000
+DTEND;TZID=Europe/Moscow:20270316T210000
+SUMMARY:C# Н15 · Теория: События и время жизни п
+ одписок
+DESCRIPTION:Неделя 15/32. События и время жизни п
+ одписок\nКнига: главы 15: события\; повтор 6
+  и 13\nПодписка и отписка\, publisher/subscriber\; отл
+ ичать событие от произвольного вызова д
+ елегата.\nКритерий: Показать сценарий ду
+ блирующей подписки и устранить его\; объ
+ яснить риск удержания объекта.\nРитм: две
+  паузы по 5 минут внутри 2 часов. Время пре
+ дположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhtt
+ ps://learn.microsoft.com/en-us/dotnet/csharp/delegates-overview\nhttps://l
+ earn.microsoft.com/en-us/dotnet/standard/garbage-collection/fundamentals
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5dc491-da32-516b-b7a6-c143cb1e4936@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270318T190000
+DTEND;TZID=Europe/Moscow:20270318T210000
+SUMMARY:C# Н15 · Практика без ИИ: События и врем
+ я жизни подписок
+DESCRIPTION:Неделя 15/32. События и время жизни п
+ одписок\nКнига: главы 15: события\; повтор 6
+  и 13\nРеализовать StateChanged\; две подписки\, о
+ тписка одной\; убедиться\, что уведомлени
+ е приходит нужное число раз.\nКритерий: П
+ оказать сценарий дублирующей подписки и
+  устранить его\; объяснить риск удержани
+ я объекта.\nРитм: две паузы по 5 минут внут
+ ри 2 часов. Время предположено: 19:00–21:00 Euro
+ pe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/
+ csharp/delegates-overview\nhttps://learn.microsoft.com/en-us/dotnet/standa
+ rd/garbage-collection/fundamentals
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:880941d3-f9bb-5204-b0fa-43d579e43337@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270320T190000
+DTEND;TZID=Europe/Moscow:20270320T210000
+SUMMARY:C# Н15 · Актуализация и ControlSystem: Событи
+ я и время жизни подписок
+DESCRIPTION:Неделя 15/32. События и время жизни п
+ одписок\nКнига: главы 15: события\; повтор 6
+  и 13\nОтделять уведомление от выполнения 
+ команды. Обсудить связь подписок с удерж
+ анием объектов. ControlSystem: Найти событие ил
+ и callback в проекте\; нарисовать владельца п
+ одписки и момент её удаления. Агент: Попр
+ осить агента найти отсутствующую отписк
+ у в изолированном фрагменте.\nКритерий: П
+ оказать сценарий дублирующей подписки и
+  устранить его\; объяснить риск удержани
+ я объекта.\nРитм: две паузы по 5 минут внут
+ ри 2 часов. Время предположено: 19:00–21:00 Euro
+ pe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/
+ csharp/delegates-overview\nhttps://learn.microsoft.com/en-us/dotnet/standa
+ rd/garbage-collection/fundamentals
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:af4b48ee-33fb-5bc8-a119-8c983165612e@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270323T190000
+DTEND;TZID=Europe/Moscow:20270323T210000
+SUMMARY:C# Н16 · Теория: Организация проекта и 
+ контроль №4
+DESCRIPTION:Неделя 16/32. Организация проекта и к
+ онтроль №4\nКнига: главы 16: основное\; при
+ ложение: XML-комментарии выборочно\nПовто
+ рить пробелы: namespace\, assembly\, internal\, зависим
+ ости проектов\; #if и #region только обзорно.\n
+ Критерий: Контроль №4: сборка с нуля\, 4 ос
+ мысленных теста\, объяснение границ сбор
+ ок.\nКонтроль заменяет обычную практику. 
+ Рубрика: теория/код/.NET/актуализация по 0
+ –2\; минимум 6/8 без нуля по теории/коду. Аг
+ ент отдельно.\nРитм: две паузы по 5 минут в
+ нутри 2 часов. Время предположено: 19:00–21:0
+ 0 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/d
+ otnet/core/tools/\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/u
+ nit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:398f3fe8-acc8-574b-bce0-d79a79737d4a@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270325T190000
+DTEND;TZID=Europe/Moscow:20270325T210000
+SUMMARY:C# Н16 · Контроль без ИИ: Организация п
+ роекта и контроль №4
+DESCRIPTION:Неделя 16/32. Организация проекта и к
+ онтроль №4\nКнига: главы 16: основное\; при
+ ложение: XML-комментарии выборочно\nКонтр
+ оль без ИИ: Разделить учебное решение на 
+ Core\, Console и Tests\; добавить первые MSTest-тесты 
+ инварианта и разбора ввода. Задание: Гра
+ ницы проектов\, сборка и 4 осмысленных те
+ ста.\nКритерий: Контроль №4: сборка с нуля
+ \, 4 осмысленных теста\, объяснение границ
+  сборок.\nКонтроль заменяет обычную прак
+ тику. Рубрика: теория/код/.NET/актуализаци
+ я по 0–2\; минимум 6/8 без нуля по теории/ко
+ ду. Агент отдельно.\nРитм: две паузы по 5 м
+ инут внутри 2 часов. Время предположено: 1
+ 9:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.
+ com/en-us/dotnet/core/tools/\nhttps://learn.microsoft.com/en-us/dotnet/cor
+ e/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3ce7c906-4272-5deb-95d7-ac1f77460fc1@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270327T190000
+DTEND;TZID=Europe/Moscow:20270327T210000
+SUMMARY:C# Н16 · Контроль с агентом: Организаци
+ я проекта и контроль №4
+DESCRIPTION:Неделя 16/32. Организация проекта и к
+ онтроль №4\nКнига: главы 16: основное\; при
+ ложение: XML-комментарии выборочно\nSDK-style 
+ проекты\, dotnet build/test и XML-summary для публично
+ го контракта\; не копировать настройку Vis
+ ual Studio 2010. ControlSystem: Нарисовать карту проек
+ тов с направлениями ссылок\; проверить о
+ тсутствие зависимости Core от консоли. Аге
+ нт: После контроля попросить ревью одног
+ о теста: какой дефект он обнаруживает и ч
+ то пропускает.\nКритерий: Контроль №4: сб
+ орка с нуля\, 4 осмысленных теста\, объясн
+ ение границ сборок.\nКонтроль заменяет о
+ бычную практику. Рубрика: теория/код/.NET/а
+ ктуализация по 0–2\; минимум 6/8 без нуля п
+ о теории/коду. Агент отдельно.\nРитм: две 
+ паузы по 5 минут внутри 2 часов. Время пре
+ дположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhtt
+ ps://learn.microsoft.com/en-us/dotnet/core/tools/\nhttps://learn.microsoft
+ .com/en-us/dotnet/core/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f841d32a-b99e-54b3-b450-50c86cd092a7@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270330T190000
+DTEND;TZID=Europe/Moscow:20270330T210000
+SUMMARY:C# Н17 · Теория: Обобщения и ограничени
+ я
+DESCRIPTION:Неделя 17/32. Обобщения и ограничени
+ я\nКнига: главы 18: основные конструкции\; 
+ ковариантность обзорно\nGeneric type/method\, T\, о
+ граничения\, типовая безопасность\; срав
+ нить с object и приведением.\nКритерий: Напи
+ сать ограничение с понятной причиной\; о
+ бъяснить\, почему List<int> не List<object>.\nРитм: д
+ ве паузы по 5 минут внутри 2 часов. Время п
+ редположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\
+ nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generi
+ cs\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/\nh
+ ttps://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp-w
+ ith-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b1f79610-e17d-561c-ab06-0ce87b17b9f3@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270401T190000
+DTEND;TZID=Europe/Moscow:20270401T210000
+SUMMARY:C# Н17 · Практика без ИИ: Обобщения и ог
+ раничения
+DESCRIPTION:Неделя 17/32. Обобщения и ограничени
+ я\nКнига: главы 18: основные конструкции\; 
+ ковариантность обзорно\nСделать Result<T> дл
+ я учебных операций и обобщённый метод по
+ иска\; не создавать универсальный framework.\n
+ Критерий: Написать ограничение с понятн
+ ой причиной\; объяснить\, почему List<int> не L
+ ist<object>.\nРитм: две паузы по 5 минут внутри 2
+  часов. Время предположено: 19:00–21:00 Europe/Mos
+ cow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp
+ /fundamentals/types/generics\nhttps://learn.microsoft.com/en-us/dotnet/csh
+ arp/fundamentals/types/\nhttps://learn.microsoft.com/en-us/dotnet/core/tes
+ ting/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ae6d59bf-c6dd-55b1-b3ef-f91fa2ffa95a@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270403T190000
+DTEND;TZID=Europe/Moscow:20270403T210000
+SUMMARY:C# Н17 · Актуализация и ControlSystem: Обобще
+ ния и ограничения
+DESCRIPTION:Неделя 17/32. Обобщения и ограничени
+ я\nКнига: главы 18: основные конструкции\; 
+ ковариантность обзорно\nПрименять сущес
+ твующие обобщённые API прежде собственно
+ й абстракции\; разобрать значение default(T). 
+ ControlSystem: Выделить контракт результата оп
+ ерации сервера/агента\; сравнить с исклю
+ чениями для ожидаемого отказа. Агент: По
+ просить найти слишком широкое обобщение
+  и убрать его\, если оно не помогает задач
+ е.\nКритерий: Написать ограничение с поня
+ тной причиной\; объяснить\, почему List<int> н
+ е List<object>.\nРитм: две паузы по 5 минут внутр
+ и 2 часов. Время предположено: 19:00–21:00 Europe
+ /Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/cs
+ harp/fundamentals/types/generics\nhttps://learn.microsoft.com/en-us/dotnet
+ /csharp/fundamentals/types/\nhttps://learn.microsoft.com/en-us/dotnet/core
+ /testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2be37e-484b-50e8-a3e6-5b6d678fd4c6@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270406T190000
+DTEND;TZID=Europe/Moscow:20270406T210000
+SUMMARY:C# Н18 · Теория: Коллекции\, перечислен
+ ие и индексаторы
+DESCRIPTION:Неделя 18/32. Коллекции\, перечислени
+ е и индексаторы\nКнига: главы 25: generic-колл
+ екции и итераторы\; 10: индексаторы\nList\, Dict
+ ionary\, HashSet\, Queue\; IEnumerable\, IEnumerator\, yield\; ArrayList/H
+ ashtable — распознавать в старом коде.\nКрит
+ ерий: Обосновать выбор трёх коллекций\; н
+ аписать yield и объяснить ленивый обход.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/standard/collections
+ /\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/gene
+ rics\nhttps://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/in
+ dexers/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5507298f-e241-5dcd-8463-817d01ad20e1@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270408T190000
+DTEND;TZID=Europe/Moscow:20270408T210000
+SUMMARY:C# Н18 · Практика без ИИ: Коллекции\, пе
+ речисление и индексаторы
+DESCRIPTION:Неделя 18/32. Коллекции\, перечислени
+ е и индексаторы\nКнига: главы 25: generic-колл
+ екции и итераторы\; 10: индексаторы\nХрани
+ ть агентов по ID в Dictionary\; обнаруживать ду
+ бли HashSet\; написать простой iterator активных
+  агентов.\nКритерий: Обосновать выбор трё
+ х коллекций\; написать yield и объяснить ле
+ нивый обход.\nРитм: две паузы по 5 минут вн
+ утри 2 часов. Время предположено: 19:00–21:00 
+ Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dot
+ net/standard/collections/\nhttps://learn.microsoft.com/en-us/dotnet/csharp
+ /fundamentals/types/generics\nhttps://learn.microsoft.com/en-us/dotnet/csh
+ arp/programming-guide/indexers/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:36bf2192-436a-561b-8555-f2ce123c1027@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270410T190000
+DTEND;TZID=Europe/Moscow:20270410T210000
+SUMMARY:C# Н18 · Актуализация и ControlSystem: Коллек
+ ции\, перечисление и индексаторы
+DESCRIPTION:Неделя 18/32. Коллекции\, перечислени
+ е и индексаторы\nКнига: главы 25: generic-колл
+ екции и итераторы\; 10: индексаторы\nВыбир
+ ать структуру по операциям\; обсудить по
+ рядок перечисления и изменение коллекци
+ и во время обхода. ControlSystem: Заменить масс
+ ив реестром\; явно определить поведение 
+ при неизвестном и повторном AgentId. Агент: 
+ Попросить агенту оценить выбор контейне
+ ров на конкретных операциях\, проверить 
+ вывод небольшим опытом.\nКритерий: Обосн
+ овать выбор трёх коллекций\; написать yield
+  и объяснить ленивый обход.\nРитм: две пау
+ зы по 5 минут внутри 2 часов. Время предпо
+ ложено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://l
+ earn.microsoft.com/en-us/dotnet/standard/collections/\nhttps://learn.micro
+ soft.com/en-us/dotnet/csharp/fundamentals/types/generics\nhttps://learn.mi
+ crosoft.com/en-us/dotnet/csharp/programming-guide/indexers/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ec92a05a-36a7-5d0c-b5bf-b385f3667bc6@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270413T190000
+DTEND;TZID=Europe/Moscow:20270413T210000
+SUMMARY:C# Н19 · Теория: LINQ и момент выполнения
+DESCRIPTION:Неделя 19/32. LINQ и момент выполнения\n
+ Книга: главы 19: основные запросы и extension me
+ thods\nWhere\, Select\, OrderBy\, GroupBy\, Any\, FirstOrDefault\; query/m
+ ethod syntax\; deferred execution и ToList.\nКритерий: Предс
+ казать результат до и после изменения ис
+ ходного списка\; обработать пустую после
+ довательность.\nРитм: две паузы по 5 минут
+  внутри 2 часов. Время предположено: 19:00–2
+ 1:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-u
+ s/dotnet/csharp/linq/\nhttps://learn.microsoft.com/en-us/dotnet/standard/c
+ ollections/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2d03e156-78d3-51c3-ab39-fe692499172a@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270415T190000
+DTEND;TZID=Europe/Moscow:20270415T210000
+SUMMARY:C# Н19 · Практика без ИИ: LINQ и момент вы
+ полнения
+DESCRIPTION:Неделя 19/32. LINQ и момент выполнения\n
+ Книга: главы 19: основные запросы и extension me
+ thods\nПостроить отчёт по статусам\, средню
+ ю задержку и список проблемных агентов\; 
+ сравнить с циклом.\nКритерий: Предсказат
+ ь результат до и после изменения исходно
+ го списка\; обработать пустую последоват
+ ельность.\nРитм: две паузы по 5 минут внут
+ ри 2 часов. Время предположено: 19:00–21:00 Euro
+ pe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/
+ csharp/linq/\nhttps://learn.microsoft.com/en-us/dotnet/standard/collection
+ s/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5baf9d6d-15f1-572a-832e-33a9795b2403@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270417T190000
+DTEND;TZID=Europe/Moscow:20270417T210000
+SUMMARY:C# Н19 · Актуализация и ControlSystem: LINQ и мо
+ мент выполнения
+DESCRIPTION:Неделя 19/32. LINQ и момент выполнения\n
+ Книга: главы 19: основные запросы и extension me
+ thods\nНе смешивать IEnumerable и запросы к БД\; д
+ еревья выражений и PLINQ только обзорно. Cont
+ rolSystem: Отследить\, когда реально читаются
+  данные для отчёта\, и нужен ли снимок кол
+ лекции. Агент: Попросить агенту переписа
+ ть один запрос циклом\; сравнить семанти
+ ку на пустом входе.\nКритерий: Предсказат
+ ь результат до и после изменения исходно
+ го списка\; обработать пустую последоват
+ ельность.\nРитм: две паузы по 5 минут внут
+ ри 2 часов. Время предположено: 19:00–21:00 Euro
+ pe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/
+ csharp/linq/\nhttps://learn.microsoft.com/en-us/dotnet/standard/collection
+ s/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dad1172e-8eca-5957-85fa-9162313ce288@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270420T190000
+DTEND;TZID=Europe/Moscow:20270420T210000
+SUMMARY:C# Н20 · Теория: Отчёты и контроль №5
+DESCRIPTION:Неделя 20/32. Отчёты и контроль №5\nКн
+ ига: главы 18–19\, 25: закрепление\nПовторит
+ ь пробелы: Повторить generics\, перебор\, слож
+ ность поиска и отложенное выполнение.\nК
+ ритерий: Контроль №5: корректный отчёт\, 
+ объяснение стоимости операций и момента
+  выполнения.\nКонтроль заменяет обычную 
+ практику. Рубрика: теория/код/.NET/актуали
+ зация по 0–2\; минимум 6/8 без нуля по теори
+ и/коду. Агент отдельно.\nРитм: две паузы п
+ о 5 минут внутри 2 часов. Время предположе
+ но: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/csharp/linq/\nhttps://learn.microsoft.com/en-us/do
+ tnet/standard/collections/\nhttps://learn.microsoft.com/en-us/dotnet/core/
+ testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cd5bde50-9ac5-5bf9-9940-fc51220f7315@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270422T190000
+DTEND;TZID=Europe/Moscow:20270422T210000
+SUMMARY:C# Н20 · Контроль без ИИ: Отчёты и контр
+ оль №5
+DESCRIPTION:Неделя 20/32. Отчёты и контроль №5\nКн
+ ига: главы 18–19\, 25: закрепление\nКонтроль 
+ без ИИ: Без ИИ сделать отчёт по журналу: г
+ руппировка по AgentId\, последний статус\, чи
+ сло ошибок\; добавить тест пустого входа 
+ и дублей. Задание: Отчёт: коллекции\, LINQ\, 
+ дубли и отложенное выполнение.\nКритерий
+ : Контроль №5: корректный отчёт\, объясне
+ ние стоимости операций и момента выполн
+ ения.\nКонтроль заменяет обычную практик
+ у. Рубрика: теория/код/.NET/актуализация по
+  0–2\; минимум 6/8 без нуля по теории/коду. А
+ гент отдельно.\nРитм: две паузы по 5 минут 
+ внутри 2 часов. Время предположено: 19:00–21
+ :00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us
+ /dotnet/csharp/linq/\nhttps://learn.microsoft.com/en-us/dotnet/standard/co
+ llections/\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/unit-tes
+ ting-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee2d6c3-e97b-5464-ba70-e5d1bd504a72@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270424T190000
+DTEND;TZID=Europe/Moscow:20270424T210000
+SUMMARY:C# Н20 · Контроль с агентом: Отчёты и ко
+ нтроль №5
+DESCRIPTION:Неделя 20/32. Отчёты и контроль №5\nКн
+ ига: главы 18–19\, 25: закрепление\nСформули
+ ровать требования к порядку\, отсутствую
+ щим данным и повторным записям до реализ
+ ации. ControlSystem: Представить отчёт как отде
+ льный компонент с входом IEnumerable и явным р
+ езультатом. Агент: После контроля поручи
+ ть агенту найти контрпример к одному зап
+ росу\; добавить регрессионный тест.\nКрит
+ ерий: Контроль №5: корректный отчёт\, объ
+ яснение стоимости операций и момента вы
+ полнения.\nКонтроль заменяет обычную пра
+ ктику. Рубрика: теория/код/.NET/актуализац
+ ия по 0–2\; минимум 6/8 без нуля по теории/к
+ оду. Агент отдельно.\nРитм: две паузы по 5 
+ минут внутри 2 часов. Время предположено:
+  19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsof
+ t.com/en-us/dotnet/csharp/linq/\nhttps://learn.microsoft.com/en-us/dotnet/
+ standard/collections/\nhttps://learn.microsoft.com/en-us/dotnet/core/testi
+ ng/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ef30c20c-5e35-58d6-916e-d73db00a96b3@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270427T190000
+DTEND;TZID=Europe/Moscow:20270427T210000
+SUMMARY:C# Н21 · Теория: Рефлексия\, атрибуты и 
+ распознавание типов
+DESCRIPTION:Неделя 21/32. Рефлексия\, атрибуты и р
+ аспознавание типов\nКнига: главы 17: основ
+ ное\; динамическая загрузка обзорно\ntypeof\
+ , GetType\, is/as\, Type\, чтение свойств и атрибуто
+ в\; границы compile-time и runtime.\nКритерий: Объяс
+ нить\, когда тип известен компилятору\, а 
+ когда проверяется во время исполнения.\n
+ Ритм: две паузы по 5 минут внутри 2 часов. 
+ Время предположено: 19:00–21:00 Europe/Moscow.\nМат
+ ериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/advanced-to
+ pics/reflection-and-attributes/\nhttps://learn.microsoft.com/en-us/dotnet/
+ csharp/fundamentals/patterns/pattern-matching
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f114947a-400b-527b-8e2a-51c8e0482b6b@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270429T190000
+DTEND;TZID=Europe/Moscow:20270429T210000
+SUMMARY:C# Н21 · Практика без ИИ: Рефлексия\, ат
+ рибуты и распознавание типов
+DESCRIPTION:Неделя 21/32. Рефлексия\, атрибуты и р
+ аспознавание типов\nКнига: главы 17: основ
+ ное\; динамическая загрузка обзорно\nСоз
+ дать диагностический вывод имён публичн
+ ых свойств и один атрибут описания\; не в
+ ызывать случайные методы через reflection.\nК
+ ритерий: Объяснить\, когда тип известен к
+ омпилятору\, а когда проверяется во врем
+ я исполнения.\nРитм: две паузы по 5 минут в
+ нутри 2 часов. Время предположено: 19:00–21:0
+ 0 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/d
+ otnet/csharp/advanced-topics/reflection-and-attributes/\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/csharp/fundamentals/patterns/pattern-matching
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9f92dbe1-2291-5300-9dad-81d2befabaf0@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270501T190000
+DTEND;TZID=Europe/Moscow:20270501T210000
+SUMMARY:C# Н21 · Актуализация и ControlSystem: Рефлек
+ сия\, атрибуты и распознавание типов
+DESCRIPTION:Неделя 21/32. Рефлексия\, атрибуты и р
+ аспознавание типов\nКнига: главы 17: основ
+ ное\; динамическая загрузка обзорно\nСра
+ внить reflection с прямым вызовом и pattern matching\;
+  упомянуть ограничения trimming/AOT без внедр
+ ения. ControlSystem: Найти применение атрибуто
+ в или сериализации\; отличить нужную мет
+ аинформацию от лишней динамики. Агент: П
+ опросить агента обосновать reflection\; предл
+ ожить прямую альтернативу и выбрать про
+ ще.\nКритерий: Объяснить\, когда тип извес
+ тен компилятору\, а когда проверяется во 
+ время исполнения.\nРитм: две паузы по 5 ми
+ нут внутри 2 часов. Время предположено: 19:
+ 00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.co
+ m/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/\nhttps://
+ learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/pattern-matc
+ hing
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7c3736-761d-5995-9084-5dacf09a5f31@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270504T190000
+DTEND;TZID=Europe/Moscow:20270504T210000
+SUMMARY:C# Н22 · Теория: Null\, неизменяемость и с
+ овременные модели
+DESCRIPTION:Неделя 22/32. Null\, неизменяемость и со
+ временные модели\nКнига: главы 20: nullable/reado
+ nly/partial/dynamic\; unsafe обзорно\; 9: небольшой при
+ мер\nОтличить int? от string? и предупреждения
+  компилятора от runtime-проверок\; ??\, ?. и явн
+ ая обработка отсутствия.\nКритерий: Объя
+ снить null для значимого и ссылочного типа
+ \; доказать сохранение инварианта снимка
+ .\nРитм: две паузы по 5 минут внутри 2 часов
+ . Время предположено: 19:00–21:00 Europe/Moscow.\nМа
+ териалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundament
+ als/null-safety/nullable-reference-types\nhttps://learn.microsoft.com/en-u
+ s/dotnet/csharp/language-reference/builtin-types/record\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/csharp/language-reference/operators/operator-overl
+ oading\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-reference
+ /unsafe-code
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:937c3bce-e5ec-5406-9551-16d9b0e74259@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270506T190000
+DTEND;TZID=Europe/Moscow:20270506T210000
+SUMMARY:C# Н22 · Практика без ИИ: Null\, неизменяе
+ мость и современные модели
+DESCRIPTION:Неделя 22/32. Null\, неизменяемость и со
+ временные модели\nКнига: главы 20: nullable/reado
+ nly/partial/dynamic\; unsafe обзорно\; 9: небольшой при
+ мер\nУстранить nullable warnings в учебном решен
+ ии без массового !\; сделать неизменяемый
+  снимок состояния.\nКритерий: Объяснить nu
+ ll для значимого и ссылочного типа\; доказ
+ ать сохранение инварианта снимка.\nРитм: 
+ две паузы по 5 минут внутри 2 часов. Время 
+ предположено: 19:00–21:00 Europe/Moscow.\nМатериалы
+ :\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safet
+ y/nullable-reference-types\nhttps://learn.microsoft.com/en-us/dotnet/cshar
+ p/language-reference/builtin-types/record\nhttps://learn.microsoft.com/en-
+ us/dotnet/csharp/language-reference/operators/operator-overloading\nhttps:
+ //learn.microsoft.com/en-us/dotnet/csharp/language-reference/unsafe-code
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b7399b22-d750-5b47-920c-a8bda93b18ae@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270508T190000
+DTEND;TZID=Europe/Moscow:20270508T210000
+SUMMARY:C# Н22 · Актуализация и ControlSystem: Null\, неи
+ зменяемость и современные модели
+DESCRIPTION:Неделя 22/32. Null\, неизменяемость и со
+ временные модели\nКнига: главы 20: nullable/reado
+ nly/partial/dynamic\; unsafe обзорно\; 9: небольшой при
+ мер\nСравнить class\, record и readonly struct\; один пр
+ имер == и Equals. Перегрузку операторов прим
+ енять только при очевидном смысле. ControlSys
+ tem: Разделить изменяемый Agent и передаваем
+ ый AgentSnapshot\; сформулировать\, допустимо л
+ и отсутствие имени. Агент: Попросить най
+ ти ложное чувство безопасности от ! и зам
+ енить одной явной проверкой.\nКритерий: О
+ бъяснить null для значимого и ссылочного т
+ ипа\; доказать сохранение инварианта сни
+ мка.\nРитм: две паузы по 5 минут внутри 2 ча
+ сов. Время предположено: 19:00–21:00 Europe/Moscow.\
+ nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fund
+ amentals/null-safety/nullable-reference-types\nhttps://learn.microsoft.com
+ /en-us/dotnet/csharp/language-reference/builtin-types/record\nhttps://lear
+ n.microsoft.com/en-us/dotnet/csharp/language-reference/operators/operator-
+ overloading\nhttps://learn.microsoft.com/en-us/dotnet/csharp/language-refe
+ rence/unsafe-code
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d2b6c00d-bdee-5201-94b6-65a106d6eb3f@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270511T190000
+DTEND;TZID=Europe/Moscow:20270511T210000
+SUMMARY:C# Н23 · Теория: Базовые типы\, время и т
+ екст
+DESCRIPTION:Неделя 23/32. Базовые типы\, время и т
+ екст\nКнига: главы 21–22: выборочно по зада
+ че\nObject/Equals/GetHashCode\, DateTimeOffset/TimeSpan\, Guid\, StringB
+ uilder\; форматирование чисел и дат\, культу
+ ра.\nКритерий: Пройти тест с разными куль
+ турами\; объяснить timestamp и длительность\, 
+ равенство и hash.\nРитм: две паузы по 5 минут
+  внутри 2 часов. Время предположено: 19:00–2
+ 1:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-u
+ s/dotnet/standard/base-types/formatting-types\nhttps://learn.microsoft.com
+ /en-us/dotnet/csharp/fundamentals/types/\nhttps://learn.microsoft.com/en-u
+ s/dotnet/standard/collections/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:17f83434-803f-528d-bbfe-72d3c2f21422@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270513T190000
+DTEND;TZID=Europe/Moscow:20270513T210000
+SUMMARY:C# Н23 · Практика без ИИ: Базовые типы\, 
+ время и текст
+DESCRIPTION:Неделя 23/32. Базовые типы\, время и т
+ екст\nКнига: главы 21–22: выборочно по зада
+ че\nРазобрать время события с часовым см
+ ещением\; вывести отчёт в русской культу
+ ре и машинный формат с InvariantCulture.\nКритери
+ й: Пройти тест с разными культурами\; объ
+ яснить timestamp и длительность\, равенство и
+  hash.\nРитм: две паузы по 5 минут внутри 2 ча
+ сов. Время предположено: 19:00–21:00 Europe/Moscow.\
+ nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/standard/ba
+ se-types/formatting-types\nhttps://learn.microsoft.com/en-us/dotnet/csharp
+ /fundamentals/types/\nhttps://learn.microsoft.com/en-us/dotnet/standard/co
+ llections/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:27759d19-129f-5c30-80f9-b568c3bc3779@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270515T190000
+DTEND;TZID=Europe/Moscow:20270515T210000
+SUMMARY:C# Н23 · Актуализация и ControlSystem: Базовы
+ е типы\, время и текст
+DESCRIPTION:Неделя 23/32. Базовые типы\, время и т
+ екст\nКнига: главы 21–22: выборочно по зада
+ че\nПроверить смысл равенства AgentId и ключ
+ а Dictionary\; не выводить заключения о скорос
+ ти без измерения. ControlSystem: Определить фор
+ мат отметки времени на границе сервера и
+  агента\; локальное время оставить предс
+ тавлению. Агент: Попросить агента найти 
+ зависимость от локальной культуры и про
+ верить её сменой культуры.\nКритерий: Про
+ йти тест с разными культурами\; объяснит
+ ь timestamp и длительность\, равенство и hash.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/standard/base-types/
+ formatting-types\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamen
+ tals/types/\nhttps://learn.microsoft.com/en-us/dotnet/standard/collections
+ /
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2cdbbf38-dc24-5686-92e1-f8427b70198b@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270518T190000
+DTEND;TZID=Europe/Moscow:20270518T210000
+SUMMARY:C# Н24 · Теория: Сборка фундамента и ко
+ нтроль №6
+DESCRIPTION:Неделя 24/32. Сборка фундамента и кон
+ троль №6\nКнига: главы 9\, 17\, 20–22: закрепле
+ ние\nПовторить пробелы: Составить карту: 
+ типы → контракты → данные → ошибки → ре
+ сурсы → отчёт. Отметить слабые связи.\nКр
+ итерий: Контроль №6: объяснение потока д
+ анных и исправление воспроизводимого де
+ фекта.\nКонтроль заменяет обычную практи
+ ку. Рубрика: теория/код/.NET/актуализация п
+ о 0–2\; минимум 6/8 без нуля по теории/коду. 
+ Агент отдельно.\nРитм: две паузы по 5 мину
+ т внутри 2 часов. Время предположено: 19:00
+ –21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/
+ en-us/dotnet/standard/garbage-collection/fundamentals\nhttps://learn.micro
+ soft.com/en-us/dotnet/csharp/fundamentals/null-safety/nullable-reference-t
+ ypes\nhttps://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/refl
+ ection-and-attributes/\nhttps://learn.microsoft.com/en-us/dotnet/core/test
+ ing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9941fc-ccbd-53b4-a4f9-aaa249c635c8@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270520T190000
+DTEND;TZID=Europe/Moscow:20270520T210000
+SUMMARY:C# Н24 · Контроль без ИИ: Сборка фундам
+ ента и контроль №6
+DESCRIPTION:Неделя 24/32. Сборка фундамента и кон
+ троль №6\nКнига: главы 9\, 17\, 20–22: закрепле
+ ние\nКонтроль без ИИ: Без ИИ расширить пр
+ иложение загрузкой и отчётом\; исправить
+  один дефект null/культуры\, написать тест 
+ до исправления. Задание: Разбор компонен
+ та и исправление ошибки null/культуры.\nКри
+ терий: Контроль №6: объяснение потока да
+ нных и исправление воспроизводимого деф
+ екта.\nКонтроль заменяет обычную практик
+ у. Рубрика: теория/код/.NET/актуализация по
+  0–2\; минимум 6/8 без нуля по теории/коду. А
+ гент отдельно.\nРитм: две паузы по 5 минут 
+ внутри 2 часов. Время предположено: 19:00–21
+ :00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us
+ /dotnet/standard/garbage-collection/fundamentals\nhttps://learn.microsoft.
+ com/en-us/dotnet/csharp/fundamentals/null-safety/nullable-reference-types\
+ nhttps://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflectio
+ n-and-attributes/\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/u
+ nit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e5194b1e-aabc-57ff-ab9c-48e57969501b@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270522T190000
+DTEND;TZID=Europe/Moscow:20270522T210000
+SUMMARY:C# Н24 · Контроль с агентом: Сборка фун
+ дамента и контроль №6
+DESCRIPTION:Неделя 24/32. Сборка фундамента и кон
+ троль №6\nКнига: главы 9\, 17\, 20–22: закрепле
+ ние\nПовторить различие GC и Dispose\; unsafe\, COM 
+ и dynamic уметь распознать\, глубокую реализ
+ ацию отложить. ControlSystem: Сделать разбор од
+ ного компонента: входы\, выходы\, зависим
+ ости\, ошибки\, ресурсы\, проверяемость. А
+ гент: После контроля дать агенту коротку
+ ю задачу с критериями и проверить diff\, те
+ ст и соответствие задаче.\nКритерий: Конт
+ роль №6: объяснение потока данных и испр
+ авление воспроизводимого дефекта.\nКонт
+ роль заменяет обычную практику. Рубрика:
+  теория/код/.NET/актуализация по 0–2\; миним
+ ум 6/8 без нуля по теории/коду. Агент отдел
+ ьно.\nРитм: две паузы по 5 минут внутри 2 ча
+ сов. Время предположено: 19:00–21:00 Europe/Moscow.\
+ nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/standard/ga
+ rbage-collection/fundamentals\nhttps://learn.microsoft.com/en-us/dotnet/cs
+ harp/fundamentals/null-safety/nullable-reference-types\nhttps://learn.micr
+ osoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/\n
+ https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp-
+ with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d73d1ac8-5483-5c82-955e-581250c474a7@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270525T190000
+DTEND;TZID=Europe/Moscow:20270525T210000
+SUMMARY:C# Н25 · Теория: Потоки выполнения и си
+ нхронизация
+DESCRIPTION:Неделя 25/32. Потоки выполнения и син
+ хронизация\nКнига: главы 23: основные меха
+ низмы\; 20: lock/volatile\nПоток\, гонка\, критичес
+ кая секция\, lock и deadlock\; volatile не заменяет с
+ инхронизацию составной операции.\nКрите
+ рий: Объяснить гонку на последовательно
+ сти действий\; предложить ограничение со
+ вместного доступа.\nРитм: две паузы по 5 м
+ инут внутри 2 часов. Время предположено: 1
+ 9:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.
+ com/en-us/dotnet/standard/parallel-programming/\nhttps://learn.microsoft.c
+ om/en-us/dotnet/standard/collections/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f8048d65-2d2f-5fad-aa6d-ef56f36682d1@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270527T190000
+DTEND;TZID=Europe/Moscow:20270527T210000
+SUMMARY:C# Н25 · Практика без ИИ: Потоки выполн
+ ения и синхронизация
+DESCRIPTION:Неделя 25/32. Потоки выполнения и син
+ хронизация\nКнига: главы 23: основные меха
+ низмы\; 20: lock/volatile\nВоспроизвести потерю и
+ нкрементов\; сравнить lock и Interlocked. Thread исп
+ ользовать как лабораторный пример.\nКрит
+ ерий: Объяснить гонку на последовательн
+ ости действий\; предложить ограничение с
+ овместного доступа.\nРитм: две паузы по 5 
+ минут внутри 2 часов. Время предположено:
+  19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsof
+ t.com/en-us/dotnet/standard/parallel-programming/\nhttps://learn.microsoft
+ .com/en-us/dotnet/standard/collections/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0e433e24-afc5-59ca-a3dd-7d03a15bdad2@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270529T190000
+DTEND;TZID=Europe/Moscow:20270529T210000
+SUMMARY:C# Н25 · Актуализация и ControlSystem: Потоки 
+ выполнения и синхронизация
+DESCRIPTION:Неделя 25/32. Потоки выполнения и син
+ хронизация\nКнига: главы 23: основные меха
+ низмы\; 20: lock/volatile\nНе переносить Thread.Abort и 
+ ручное управление потоками в рабочую ос
+ нову\; ThreadPool/TPL изучать как следующий сло
+ й. ControlSystem: Определить общие изменяемые д
+ анные при одновременном обновлении стат
+ усов и чтении отчёта. Агент: Попросить ре
+ вью одной критической секции\; проверить
+  сценарий взаимной блокировки на бумаге.
+ \nКритерий: Объяснить гонку на последова
+ тельности действий\; предложить огранич
+ ение совместного доступа.\nРитм: две пауз
+ ы по 5 минут внутри 2 часов. Время предпол
+ ожено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://lea
+ rn.microsoft.com/en-us/dotnet/standard/parallel-programming/\nhttps://lear
+ n.microsoft.com/en-us/dotnet/standard/collections/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c0fb998c-8aca-5208-8a47-6bb5f17e0716@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270601T190000
+DTEND;TZID=Europe/Moscow:20270601T210000
+SUMMARY:C# Н26 · Теория: Task\, async/await и отмена
+DESCRIPTION:Неделя 26/32. Task\, async/await и отмена\nКни
+ га: главы 24: Task\; async/await — дополнение вне к
+ ниги\nРазличать конкурентность\, паралле
+ лизм и асинхронный I/O\; await не означает от
+ дельный поток. CancellationToken\, Task.WhenAll.\nКритер
+ ий: Объяснить I/O-bound и CPU-bound\; отмена завер
+ шает опрос предсказуемо\, JSON читается об
+ ратно.\nРитм: две паузы по 5 минут внутри 2 
+ часов. Время предположено: 19:00–21:00 Europe/Mosc
+ ow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/
+ asynchronous-programming/\nhttps://learn.microsoft.com/en-us/dotnet/standa
+ rd/parallel-programming/\nhttps://learn.microsoft.com/en-us/dotnet/standar
+ d/serialization/system-text-json/overview
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f4adc5a1-e7f3-5129-837c-0009483aad1f@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270603T190000
+DTEND;TZID=Europe/Moscow:20270603T210000
+SUMMARY:C# Н26 · Практика без ИИ: Task\, async/await и от
+ мена
+DESCRIPTION:Неделя 26/32. Task\, async/await и отмена\nКни
+ га: главы 24: Task\; async/await — дополнение вне к
+ ниги\nСделать три искусственных опроса ч
+ ерез Task.Delay\; добавить отмену и обработку 
+ сбоя одного запроса.\nКритерий: Объяснит
+ ь I/O-bound и CPU-bound\; отмена завершает опрос п
+ редсказуемо\, JSON читается обратно.\nРитм: 
+ две паузы по 5 минут внутри 2 часов. Время 
+ предположено: 19:00–21:00 Europe/Moscow.\nМатериалы
+ :\nhttps://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programmin
+ g/\nhttps://learn.microsoft.com/en-us/dotnet/standard/parallel-programming
+ /\nhttps://learn.microsoft.com/en-us/dotnet/standard/serialization/system-
+ text-json/overview
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4feb9f4f-bcd8-53bf-bd96-c6701848cadc@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270605T190000
+DTEND;TZID=Europe/Moscow:20270605T210000
+SUMMARY:C# Н26 · Актуализация и ControlSystem: Task\, async/
+ await и отмена
+DESCRIPTION:Неделя 26/32. Task\, async/await и отмена\nКни
+ га: главы 24: Task\; async/await — дополнение вне к
+ ниги\nНе блокировать асинхронный путь че
+ рез .Result/.Wait\; async void оставить только специ
+ альным обработчикам событий. ControlSystem: Сп
+ роектировать отмену цикла агента и заве
+ ршение незаконченной работы\; сохранить 
+ снимок в JSON. Агент: Попросить ревью отмен
+ ы\; проверить\, передан ли токен до операц
+ ии\, которая действительно ждёт.\nКритери
+ й: Объяснить I/O-bound и CPU-bound\; отмена заверш
+ ает опрос предсказуемо\, JSON читается обр
+ атно.\nРитм: две паузы по 5 минут внутри 2 ч
+ асов. Время предположено: 19:00–21:00 Europe/Moscow
+ .\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/csharp/as
+ ynchronous-programming/\nhttps://learn.microsoft.com/en-us/dotnet/standard
+ /parallel-programming/\nhttps://learn.microsoft.com/en-us/dotnet/standard/
+ serialization/system-text-json/overview
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e31fca08-4b23-5a6b-8e6d-ef91360d5b38@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270608T190000
+DTEND;TZID=Europe/Moscow:20270608T210000
+SUMMARY:C# Н27 · Теория: HTTP и сетевые ошибки
+DESCRIPTION:Неделя 27/32. HTTP и сетевые ошибки\nКни
+ га: главы 26: понятия HTTP/URI\; старые классы 
+ сравнительно\nЗапрос/ответ\, коды статус
+ а\, заголовки\, тайм-аут\, DNS/сетевая ошибк
+ а\; транспортный сбой отличается от неус
+ пешного HTTP-ответа.\nКритерий: Показать че
+ тыре сценария сетевого поведения и объя
+ снить жизненный цикл клиента.\nРитм: две 
+ паузы по 5 минут внутри 2 часов. Время пре
+ дположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhtt
+ ps://learn.microsoft.com/en-us/dotnet/fundamentals/networking/http/httpcli
+ ent\nhttps://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programm
+ ing/\nhttps://learn.microsoft.com/en-us/dotnet/standard/serialization/syst
+ em-text-json/overview
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:842d6b06-2f82-5c30-8fcd-6288dc524e37@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270610T190000
+DTEND;TZID=Europe/Moscow:20270610T210000
+SUMMARY:C# Н27 · Практика без ИИ: HTTP и сетевые о
+ шибки
+DESCRIPTION:Неделя 27/32. HTTP и сетевые ошибки\nКни
+ га: главы 26: понятия HTTP/URI\; старые классы 
+ сравнительно\nСоздать учебный клиент HttpC
+ lient к локальному stub или тестовому endpoint: у
+ спех\, 500\, задержка и отмена.\nКритерий: По
+ казать четыре сценария сетевого поведен
+ ия и объяснить жизненный цикл клиента.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/fundamentals/network
+ ing/http/httpclient\nhttps://learn.microsoft.com/en-us/dotnet/csharp/async
+ hronous-programming/\nhttps://learn.microsoft.com/en-us/dotnet/standard/se
+ rialization/system-text-json/overview
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a83001-933a-5c6a-aeab-43d9ed09ac5a@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270612T190000
+DTEND;TZID=Europe/Moscow:20270612T210000
+SUMMARY:C# Н27 · Актуализация и ControlSystem: HTTP и се
+ тевые ошибки
+DESCRIPTION:Неделя 27/32. HTTP и сетевые ошибки\nКни
+ га: главы 26: понятия HTTP/URI\; старые классы 
+ сравнительно\nИспользовать HttpClient вместо
+  WebRequest\; не создавать новый клиент на каж
+ дый опрос. Повторять запросы только с по
+ нятной политикой. ControlSystem: Описать контр
+ акт heartbeat\; выбрать ID\, timestamp и статус\, про
+ верить сериализацию и ошибку ответа. Аге
+ нт: Попросить агенту составить таблицу с
+ боев\; реализовать два самых важных тест
+ а через подменяемый транспорт.\nКритерий
+ : Показать четыре сценария сетевого пове
+ дения и объяснить жизненный цикл клиент
+ а.\nРитм: две паузы по 5 минут внутри 2 часо
+ в. Время предположено: 19:00–21:00 Europe/Moscow.\nМ
+ атериалы:\nhttps://learn.microsoft.com/en-us/dotnet/fundamentals/n
+ etworking/http/httpclient\nhttps://learn.microsoft.com/en-us/dotnet/csharp
+ /asynchronous-programming/\nhttps://learn.microsoft.com/en-us/dotnet/stand
+ ard/serialization/system-text-json/overview
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3e4b7350-d656-578f-9a04-852bd004f798@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270615T190000
+DTEND;TZID=Europe/Moscow:20270615T210000
+SUMMARY:C# Н28 · Теория: Сетевой компонент и ко
+ нтроль №7
+DESCRIPTION:Неделя 28/32. Сетевой компонент и кон
+ троль №7\nКнига: главы 23–26: повтор\; новые
+  темы не добавлять\nПовторить пробелы: По
+ вторить отмену\, владение ресурсами и ко
+ нкурентный доступ\; сформулировать гара
+ нтии при остановке.\nКритерий: Контроль 
+ №7: управляемое завершение и доказуемое 
+ поведение при сбоях\; 3 теста сетевого ко
+ мпонента.\nКонтроль заменяет обычную пра
+ ктику. Рубрика: теория/код/.NET/актуализац
+ ия по 0–2\; минимум 6/8 без нуля по теории/к
+ оду. Агент отдельно.\nРитм: две паузы по 5 
+ минут внутри 2 часов. Время предположено:
+  19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.microsof
+ t.com/en-us/dotnet/fundamentals/networking/http/httpclient\nhttps://learn.
+ microsoft.com/en-us/dotnet/csharp/asynchronous-programming/\nhttps://learn
+ .microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f337b424-24b5-57d6-96e5-0c8afaae15ac@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270617T190000
+DTEND;TZID=Europe/Moscow:20270617T210000
+SUMMARY:C# Н28 · Контроль без ИИ: Сетевой компо
+ нент и контроль №7
+DESCRIPTION:Неделя 28/32. Сетевой компонент и кон
+ троль №7\nКнига: главы 23–26: повтор\; новые
+  темы не добавлять\nКонтроль без ИИ: Без И
+ И собрать клиент опроса с fake-транспортом
+ \, тайм-аутом\, отменой и проверкой ответа
+ \; никаких реальных команд управления. За
+ дание: Опрос: отмена\, тайм-аут и сетевые 
+ отказы.\nКритерий: Контроль №7: управляем
+ ое завершение и доказуемое поведение пр
+ и сбоях\; 3 теста сетевого компонента.\nКо
+ нтроль заменяет обычную практику. Рубри
+ ка: теория/код/.NET/актуализация по 0–2\; ми
+ нимум 6/8 без нуля по теории/коду. Агент от
+ дельно.\nРитм: две паузы по 5 минут внутри 
+ 2 часов. Время предположено: 19:00–21:00 Europe/Mo
+ scow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/funda
+ mentals/networking/http/httpclient\nhttps://learn.microsoft.com/en-us/dotn
+ et/csharp/asynchronous-programming/\nhttps://learn.microsoft.com/en-us/dot
+ net/core/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:34ef6f8a-beff-5328-ad28-5167ab90f571@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270619T190000
+DTEND;TZID=Europe/Moscow:20270619T210000
+SUMMARY:C# Н28 · Контроль с агентом: Сетевой ко
+ мпонент и контроль №7
+DESCRIPTION:Неделя 28/32. Сетевой компонент и кон
+ троль №7\nКнига: главы 23–26: повтор\; новые
+  темы не добавлять\nCPU parallelism и PLINQ оставит
+ ь факультативом\, если основной сценарий
+  ждёт сеть. ControlSystem: Разобрать цепочку: ис
+ точник → клиент → обработчик → хранили
+ ще → отчёт\; найти место потери ошибки. А
+ гент: После контроля агент предлагает де
+ фект в обработке сбоя\; принять исправле
+ ние только после воспроизведения.\nКрите
+ рий: Контроль №7: управляемое завершение
+  и доказуемое поведение при сбоях\; 3 тест
+ а сетевого компонента.\nКонтроль заменяе
+ т обычную практику. Рубрика: теория/код/.N
+ ET/актуализация по 0–2\; минимум 6/8 без нул
+ я по теории/коду. Агент отдельно.\nРитм: д
+ ве паузы по 5 минут внутри 2 часов. Время п
+ редположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\
+ nhttps://learn.microsoft.com/en-us/dotnet/fundamentals/networking/http/htt
+ pclient\nhttps://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-prog
+ ramming/\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/unit-testi
+ ng-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e51e8916-0373-53da-8477-a28266a4f2eb@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270622T190000
+DTEND;TZID=Europe/Moscow:20270622T210000
+SUMMARY:C# Н29 · Теория: Современный C# и платфо
+ рма .NET 10
+DESCRIPTION:Неделя 29/32. Современный C# и платфор
+ ма .NET 10\nКнига: главы Повтор 8\, 10\, 12\, 19–20\; 
+ обновления вне книги\nСистематизировать
+  records\, pattern matching\, nullable\, init/required\, collection expres
+ sions\; отделить удобный синтаксис от семан
+ тики.\nКритерий: Объяснить два полезных и
+ зменения и одно\, которое проекту пока не
+  нужно\; тесты не изменили смысл.\nРитм: дв
+ е паузы по 5 минут внутри 2 часов. Время пр
+ едположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nh
+ ttps://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14\nhttps:
+ //learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types
+ /record\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patt
+ erns/pattern-matching\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fun
+ damentals/null-safety/nullable-reference-types
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e20234fd-ee67-5145-b10b-74a2f56e93c5@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270624T190000
+DTEND;TZID=Europe/Moscow:20270624T210000
+SUMMARY:C# Н29 · Практика без ИИ: Современный C# 
+ и платформа .NET 10
+DESCRIPTION:Неделя 29/32. Современный C# и платфор
+ ма .NET 10\nКнига: главы Повтор 8\, 10\, 12\, 19–20\; 
+ обновления вне книги\nПереписать только 
+ один маленький модуль в современном сти
+ ле\; сравнить поведение прежними тестами
+ .\nКритерий: Объяснить два полезных измен
+ ения и одно\, которое проекту пока не нуж
+ но\; тесты не изменили смысл.\nРитм: две па
+ узы по 5 минут внутри 2 часов. Время предп
+ оложено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps:/
+ /learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14\nhttps://lear
+ n.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/recor
+ d\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/p
+ attern-matching\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundament
+ als/null-safety/nullable-reference-types
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a2121de2-452f-590c-9904-fc59e4a8e028@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270626T190000
+DTEND;TZID=Europe/Moscow:20270626T210000
+SUMMARY:C# Н29 · Актуализация и ControlSystem: Соврем
+ енный C# и платформа .NET 10
+DESCRIPTION:Неделя 29/32. Современный C# и платфор
+ ма .NET 10\nКнига: главы Повтор 8\, 10\, 12\, 19–20\; 
+ обновления вне книги\nПрочитать C# 14: выбр
+ ать extension members или field-backed property для лабора
+ торного примера\; остальные возможности 
+ распознавать. ControlSystem: Проверить TargetFramewor
+ k\, версии пакетов\, предупреждения и факт
+ ическую версию компилятора учебного про
+ екта. Агент: Попросить минимальный diff бе
+ з массового обновления\; проверить кажду
+ ю новую конструкцию по Learn.\nКритерий: Объ
+ яснить два полезных изменения и одно\, ко
+ торое проекту пока не нужно\; тесты не из
+ менили смысл.\nРитм: две паузы по 5 минут в
+ нутри 2 часов. Время предположено: 19:00–21:0
+ 0 Europe/Moscow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/d
+ otnet/csharp/whats-new/csharp-14\nhttps://learn.microsoft.com/en-us/dotnet
+ /csharp/language-reference/builtin-types/record\nhttps://learn.microsoft.c
+ om/en-us/dotnet/csharp/fundamentals/patterns/pattern-matching\nhttps://lea
+ rn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/nullable-ref
+ erence-types
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:38a5f960-1b00-5fe1-8ad0-2c18b850c795@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270629T190000
+DTEND;TZID=Europe/Moscow:20270629T210000
+SUMMARY:C# Н30 · Теория: Проверенная актуализа
+ ция до .NET 11/C# 15
+DESCRIPTION:Неделя 30/32. Проверенная актуализац
+ ия до .NET 11/C# 15\nКнига: главы Дополнение вн
+ е книги\; основная ветка остаётся net10.0\nПо
+ вторно проверить официальный статус рел
+ иза\, поддержку\, совместимость SDK и пакет
+ ов\; записать дату и ссылки.\nКритерий: Ес
+ ть таблица SDK/TFM/C#/пакеты\, протокол build/test 
+ и обоснование оставаться на 10 или пробов
+ ать 11.\nРитм: две паузы по 5 минут внутри 2 
+ часов. Время предположено: 19:00–21:00 Europe/Mosc
+ ow.\nМатериалы:\nhttps://learn.microsoft.com/en-us/dotnet/core/po
+ rting/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-1
+ 5\nhttps://learn.microsoft.com/en-us/dotnet/core/tools/\nhttps://learn.mic
+ rosoft.com/en-us/dotnet/core/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d3ae6232-f68a-5ae8-adbf-39fa08a6fdde@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270701T190000
+DTEND;TZID=Europe/Moscow:20270701T210000
+SUMMARY:C# Н30 · Практика без ИИ: Проверенная а
+ ктуализация до .NET 11/C# 15
+DESCRIPTION:Неделя 30/32. Проверенная актуализац
+ ия до .NET 11/C# 15\nКнига: главы Дополнение вн
+ е книги\; основная ветка остаётся net10.0\nВ 
+ отдельной ветке учебного проекта перейт
+ и на net11.0\, собрать и запустить прежние те
+ сты\; при несовместимости сохранить отчё
+ т и откатить ветку.\nКритерий: Есть табли
+ ца SDK/TFM/C#/пакеты\, протокол build/test и обосно
+ вание оставаться на 10 или пробовать 11.\nР
+ итм: две паузы по 5 минут внутри 2 часов. В
+ ремя предположено: 19:00–21:00 Europe/Moscow.\nМате
+ риалы:\nhttps://learn.microsoft.com/en-us/dotnet/core/porting/\nhttps
+ ://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15\nhttps://le
+ arn.microsoft.com/en-us/dotnet/core/tools/\nhttps://learn.microsoft.com/en
+ -us/dotnet/core/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5a821721-86cc-5eba-9ba5-7d09adfa2a24@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270703T190000
+DTEND;TZID=Europe/Moscow:20270703T210000
+SUMMARY:C# Н30 · Актуализация и ControlSystem: Провер
+ енная актуализация до .NET 11/C# 15
+DESCRIPTION:Неделя 30/32. Проверенная актуализац
+ ия до .NET 11/C# 15\nКнига: главы Дополнение вн
+ е книги\; основная ветка остаётся net10.0\nC# 1
+ 5 уже указан как выпущенный в источниках 
+ на 04.12.2026\; изучить одну стабильную возмо
+ жность на примере. Preview memory safety не включа
+ ть в основу. ControlSystem: Не обновлять настоя
+ щий ControlSystem вслепую: сначала инвентариза
+ ция зависимостей и план отката\; миграци
+ я здесь только учебная. Агент: Поручить а
+ генту инвентаризацию совместимости\, пе
+ репроверить ссылки\, версии и результаты
+  самостоятельно.\nКритерий: Есть таблица 
+ SDK/TFM/C#/пакеты\, протокол build/test и обоснова
+ ние оставаться на 10 или пробовать 11.\nРит
+ м: две паузы по 5 минут внутри 2 часов. Вре
+ мя предположено: 19:00–21:00 Europe/Moscow.\nМатери
+ алы:\nhttps://learn.microsoft.com/en-us/dotnet/core/porting/\nhttps://l
+ earn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15\nhttps://learn.
+ microsoft.com/en-us/dotnet/core/tools/\nhttps://learn.microsoft.com/en-us/
+ dotnet/core/testing/unit-testing-csharp-with-mstest
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:59bcf032-52ce-500d-8d27-496f8ab0f9fc@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270706T190000
+DTEND;TZID=Europe/Moscow:20270706T210000
+SUMMARY:C# Н31 · Теория: Самостоятельное улучш
+ ение компонента
+DESCRIPTION:Неделя 31/32. Самостоятельное улучше
+ ние компонента\nКнига: главы Повтор по об
+ наруженным пробелам\nВыбрать одну огран
+ иченную проблему и написать требования: 
+ вход\, выход\, ошибки\, критерии\, что не вх
+ одит в задачу.\nКритерий: Можно объяснить
+  каждое изменение и восстановить основн
+ ую логику без агента\; есть тест\, обнаруж
+ ивающий прежний дефект.\nРитм: две паузы 
+ по 5 минут внутри 2 часов. Время предполож
+ ено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhttps://learn.m
+ icrosoft.com/en-us/dotnet/core/testing/unit-testing-csharp-with-mstest\nht
+ tps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented
+ /\nhttps://learn.microsoft.com/en-us/dotnet/fundamentals/networking/http/h
+ ttpclient
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9141b301-1205-5eb5-bac2-26645f1fe534@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270708T190000
+DTEND;TZID=Europe/Moscow:20270708T210000
+SUMMARY:C# Н31 · Практика без ИИ: Самостоятельн
+ ое улучшение компонента
+DESCRIPTION:Неделя 31/32. Самостоятельное улучше
+ ние компонента\nКнига: главы Повтор по об
+ наруженным пробелам\nСделать полезное и
+ зменение: дедупликация heartbeat или обработ
+ ка устаревшего статуса\; тесты обычного 
+ и граничного случая.\nКритерий: Можно объ
+ яснить каждое изменение и восстановить 
+ основную логику без агента\; есть тест\, о
+ бнаруживающий прежний дефект.\nРитм: две 
+ паузы по 5 минут внутри 2 часов. Время пре
+ дположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\nhtt
+ ps://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp-wit
+ h-mstest\nhttps://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/obj
+ ect-oriented/\nhttps://learn.microsoft.com/en-us/dotnet/fundamentals/netwo
+ rking/http/httpclient
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a90e2f-cde8-515a-b426-042512f07730@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270710T190000
+DTEND;TZID=Europe/Moscow:20270710T210000
+SUMMARY:C# Н31 · Актуализация и ControlSystem: Самост
+ оятельное улучшение компонента
+DESCRIPTION:Неделя 31/32. Самостоятельное улучше
+ ние компонента\nКнига: главы Повтор по об
+ наруженным пробелам\nСоставить короткую
+  записку о двух вариантах и цене поддерж
+ ки\; API и БД в этом блоке необязательны. Cont
+ rolSystem: Провести предметный разбор выбран
+ ного компонента реального проекта либо 
+ учебной модели с явно указанными предпо
+ ложениями. Агент: Сначала собственный пл
+ ан\; агент делает только ревью или ограни
+ ченный diff. Отклонить хотя бы одно неподх
+ одящее предложение с причиной.\nКритерий
+ : Можно объяснить каждое изменение и вос
+ становить основную логику без агента\; е
+ сть тест\, обнаруживающий прежний дефект
+ .\nРитм: две паузы по 5 минут внутри 2 часов
+ . Время предположено: 19:00–21:00 Europe/Moscow.\nМа
+ териалы:\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/uni
+ t-testing-csharp-with-mstest\nhttps://learn.microsoft.com/en-us/dotnet/csh
+ arp/fundamentals/object-oriented/\nhttps://learn.microsoft.com/en-us/dotne
+ t/fundamentals/networking/http/httpclient
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a571d07e-939f-5fb4-9029-77b5c0de07cd@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270713T190000
+DTEND;TZID=Europe/Moscow:20270713T210000
+SUMMARY:C# Н32 · Теория: Итоговый контроль №8 и 
+ следующий этап
+DESCRIPTION:Неделя 32/32. Итоговый контроль №8 и 
+ следующий этап\nКнига: главы Все основны
+ е темы\; 9\, 17\, 20\, 21–22 — по выбранной глуби
+ не\nПовторить пробелы: Повторить карту з
+ наний и список ошибок. Глубокие unsafe/COM\, с
+ правочник System и тонкости PLINQ не считать о
+ своенными автоматически.\nКритерий: Конт
+ роль №8: работающий учебный компонент\, в
+ оспроизводимые проверки\, устное объясн
+ ение. Календарное окончание не равно про
+ фессиональному грейду.\nКонтроль заменя
+ ет обычную практику. Рубрика: теория/код/
+ .NET/актуализация по 0–2\; минимум 6/8 без ну
+ ля по теории/коду. Агент отдельно.\nРитм: 
+ две паузы по 5 минут внутри 2 часов. Время 
+ предположено: 19:00–21:00 Europe/Moscow.\nМатериалы
+ :\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csha
+ rp-with-mstest\nhttps://learn.microsoft.com/en-us/dotnet/core/tools/\nhttp
+ s://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:79881bc2-b3de-5887-a667-8414dd867a6f@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270715T190000
+DTEND;TZID=Europe/Moscow:20270715T210000
+SUMMARY:C# Н32 · Контроль без ИИ: Итоговый конт
+ роль №8 и следующий этап
+DESCRIPTION:Неделя 32/32. Итоговый контроль №8 и 
+ следующий этап\nКнига: главы Все основны
+ е темы\; 9\, 17\, 20\, 21–22 — по выбранной глуби
+ не\nКонтроль без ИИ: Без ИИ собрать небол
+ ьшой сценарий: прочитать данные\, обнови
+ ть реестр\, построить отчёт\; объяснить о
+ дин сетевой тест и одно инженерное решен
+ ие. Задание: Самостоятельный сквозной сц
+ енарий и защита решения.\nКритерий: Контр
+ оль №8: работающий учебный компонент\, во
+ спроизводимые проверки\, устное объясне
+ ние. Календарное окончание не равно проф
+ ессиональному грейду.\nКонтроль заменяе
+ т обычную практику. Рубрика: теория/код/.N
+ ET/актуализация по 0–2\; минимум 6/8 без нул
+ я по теории/коду. Агент отдельно.\nРитм: д
+ ве паузы по 5 минут внутри 2 часов. Время п
+ редположено: 19:00–21:00 Europe/Moscow.\nМатериалы:\
+ nhttps://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp
+ -with-mstest\nhttps://learn.microsoft.com/en-us/dotnet/core/tools/\nhttps:
+ //learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0d201b30-65b5-58a2-b9b6-9ecbcdc92020@study.local
+DTSTAMP:20261204T120000Z
+DTSTART;TZID=Europe/Moscow:20270717T190000
+DTEND;TZID=Europe/Moscow:20270717T210000
+SUMMARY:C# Н32 · Контроль с агентом: Итоговый к
+ онтроль №8 и следующий этап
+DESCRIPTION:Неделя 32/32. Итоговый контроль №8 и 
+ следующий этап\nКнига: главы Все основны
+ е темы\; 9\, 17\, 20\, 21–22 — по выбранной глуби
+ не\nПодвести итоги: что делаю сам\, что на
+ хожу в документации\, что пока делаю с по
+ мощью. Выбрать два пробела на следующий 
+ месяц. ControlSystem: Защитить путь одной опера
+ ции и границы ответственности компонент
+ а\; показать допущения\, альтернативу и о
+ тказный сценарий. Агент: Отдельно оценит
+ ь работу с агентом по рубрике: постановк
+ а\, проверка\, тестирование\, объяснение\; 
+ зафиксировать следующий шаг.\nКритерий: 
+ Контроль №8: работающий учебный компоне
+ нт\, воспроизводимые проверки\, устное об
+ ъяснение. Календарное окончание не равн
+ о профессиональному грейду.\nКонтроль за
+ меняет обычную практику. Рубрика: теория
+ /код/.NET/актуализация по 0–2\; минимум 6/8 бе
+ з нуля по теории/коду. Агент отдельно.\nРи
+ тм: две паузы по 5 минут внутри 2 часов. Вр
+ емя предположено: 19:00–21:00 Europe/Moscow.\nМатер
+ иалы:\nhttps://learn.microsoft.com/en-us/dotnet/core/testing/unit-test
+ ing-csharp-with-mstest\nhttps://learn.microsoft.com/en-us/dotnet/core/tool
+ s/\nhttps://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programmi
+ ng/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

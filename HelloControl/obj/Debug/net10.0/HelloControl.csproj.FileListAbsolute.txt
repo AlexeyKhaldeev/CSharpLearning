@@ -15,3 +15,21 @@
 /Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/obj/Debug/net10.0/HelloControl.pdb
 /Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/obj/Debug/net10.0/HelloControl.genruntimeconfig.cache
 /Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/obj/Debug/net10.0/ref/HelloControl.dll
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/bin/Debug/net10.0/HelloControl
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/bin/Debug/net10.0/HelloControl.deps.json
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/bin/Debug/net10.0/HelloControl.runtimeconfig.json
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/bin/Debug/net10.0/HelloControl.dll
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/bin/Debug/net10.0/HelloControl.pdb
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.csproj.AssemblyReference.cache
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.AssemblyInfoInputs.cache
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.AssemblyInfo.cs
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.csproj.CoreCompileInputs.cache
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.sourcelink.json
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloCon.B86AA760.Up2Date
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.dll
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/refint/HelloControl.dll
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.pdb
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/HelloControl.genruntimeconfig.cache
+/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/Debug/net10.0/ref/HelloControl.dll

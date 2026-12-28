@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/HelloControl.csproj": {}
+    "/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/HelloControl.csproj": {}
   },
   "projects": {
-    "/Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/HelloControl.csproj": {
+    "/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/HelloControl.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/HelloControl.csproj",
+        "projectUniqueName": "/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/HelloControl.csproj",
         "projectName": "HelloControl",
-        "projectPath": "/Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/HelloControl.csproj",
+        "projectPath": "/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/HelloControl.csproj",
         "packagesPath": "/Users/alexeyhaldeev/.nuget/packages/",
-        "outputPath": "/Users/alexeyhaldeev/Desktop/Обучение С#/HelloControl/obj/",
+        "outputPath": "/Users/alexeyhaldeev/Desktop/CSharpLearning/CSharpLearning/HelloControl/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/alexeyhaldeev/.nuget/NuGet/NuGet.Config"
